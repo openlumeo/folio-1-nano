@@ -1,0 +1,5728 @@
+{
+ "variant": "main",
+ "entries": {
+  "form-1040": {
+   "id": "form-1040",
+   "label": "Form 1040",
+   "title": "U.S. Individual Income Tax Return",
+   "revision": "2025 Form 1040",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1040(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1040--2025.pdf",
+   "boxes": [
+    "11b Amount from line 11a (adjusted gross income)",
+    "12a Someone can claim",
+    "13a Qualified business income deduction from Form 8995 or Form 8995-A",
+    "15 Qualifying",
+    "27a Earned income credit (EIC)",
+    "38 Estimated tax penalty (see instructions)",
+    "13a Married filing",
+    "25a Refundable"
+   ]
+  },
+  "form-1040-nr": {
+   "id": "form-1040-nr",
+   "label": "Form 1040-NR",
+   "title": "U.S. Nonresident Alien Income Tax Return",
+   "revision": "2025 Form 1040-NR",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1040-?NR(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1040-nr.pdf",
+   "boxes": [
+    "1a Effectively",
+    "1b Connected",
+    "1c With U.S",
+    "1d Trade or",
+    "1e Business",
+    "1i RRB-1042-S,",
+    "25a Refundable",
+    "35a Direct deposit?"
+   ]
+  },
+  "form-1040-nr-schedule-a": {
+   "id": "form-1040-nr-schedule-a",
+   "label": "Schedule A (Form 1040-NR)",
+   "title": "Itemized Deductions",
+   "revision": "2025 Schedule A (Form 1040-NR)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+1040-?NR\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040-nr",
+   "source_file": "data/raw/kyotofin_blank/form-1040-nr-schedule-a.pdf",
+   "boxes": [
+    "1b Gifts to U.S",
+    "2 Caution: If",
+    "5 Casualty"
+   ]
+  },
+  "form-1040-nr-schedule-nec": {
+   "id": "form-1040-nr-schedule-nec",
+   "label": "Schedule NEC (Form 1040-NR)",
+   "title": "Tax on Income Not Effectively Connected With a U.S. Trade or Business",
+   "revision": "2025 Schedule NEC (Form 1040-NR)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+NEC\\s*\\(Form\\s+1040-?NR\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040-nr",
+   "source_file": "data/raw/kyotofin_blank/form-1040-nr-schedule-nec.pdf",
+   "boxes": []
+  },
+  "form-1040-nr-schedule-oi": {
+   "id": "form-1040-nr-schedule-oi",
+   "label": "Schedule OI (Form 1040-NR)",
+   "title": "Other Information",
+   "revision": "2025 Schedule OI (Form 1040-NR)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+OI\\s*\\(Form\\s+1040-?NR\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040-nr",
+   "source_file": "data/raw/kyotofin_blank/form-1040-nr-schedule-oi.pdf",
+   "boxes": []
+  },
+  "form-1040-nr-schedule-p": {
+   "id": "form-1040-nr-schedule-p",
+   "label": "Schedule P (Form 1040-NR)",
+   "title": "Foreign Partner\u2019s Interests in Certain Partnerships Transferred During Tax Year",
+   "revision": "2025 Schedule P (Form 1040-NR)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+P\\s*\\(Form\\s+1040-?NR\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040-nr",
+   "source_file": "data/raw/kyotofin_blank/form-1040-nr-schedule-p.pdf",
+   "boxes": []
+  },
+  "form-1040-schedule-1": {
+   "id": "form-1040-schedule-1",
+   "label": "Schedule 1 (Form 1040)",
+   "title": "Additional Income and Adjustments to Income",
+   "revision": "2025 Schedule 1 (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+1\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-1.pdf",
+   "boxes": [
+    "4 Other gains or (losses). Check if any from Form(s):",
+    "19a Alimony paid",
+    "2a Alimony received",
+    "8 Other income:"
+   ]
+  },
+  "form-1040-schedule-1-a": {
+   "id": "form-1040-schedule-1-a",
+   "label": "Schedule 1-A (Form 1040)",
+   "title": "Additional Deductions",
+   "revision": "2025 Schedule 1-A (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+1\\-A\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-1-a.pdf",
+   "boxes": [
+    "5 Qualified tips received in the course of a trade or business",
+    "13 Part III"
+   ]
+  },
+  "form-1040-schedule-2": {
+   "id": "form-1040-schedule-2",
+   "label": "Schedule 2 (Form 1040)",
+   "title": "Additional Taxes",
+   "revision": "2025 Schedule 2 (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+2\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-2.pdf",
+   "boxes": []
+  },
+  "form-1040-schedule-3": {
+   "id": "form-1040-schedule-3",
+   "label": "Schedule 3 (Form 1040)",
+   "title": "Additional Credits and Payments",
+   "revision": "2025 Schedule 3 (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+3\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-3.pdf",
+   "boxes": [
+    "6 Other nonrefundable credits:",
+    "9 Net premium tax credit. Attach Form 8962",
+    "13 Other payments or refundable credits:"
+   ]
+  },
+  "form-1040-schedule-8812": {
+   "id": "form-1040-schedule-8812",
+   "label": "Schedule 8812 (Form 1040)",
+   "title": "Credits for Qualifying Children and Other Dependents",
+   "revision": "2025 Schedule 8812 (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+8812\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-8812.pdf",
+   "boxes": [
+    "18a Earned income (see instructions)",
+    "19 Is the amount on line 18a more than $2,500?"
+   ]
+  },
+  "form-1040-schedule-a": {
+   "id": "form-1040-schedule-a",
+   "label": "Schedule A (Form 1040)",
+   "title": "Itemized Deductions",
+   "revision": "2025 Schedule A (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-a.pdf",
+   "boxes": [
+    "1 Medical and dental expenses (see instructions)",
+    "4 Taxes You",
+    "5 State and local taxes (SALT)",
+    "6 Other taxes. List type and amount:",
+    "7 Interest",
+    "8 Home mortgage interest and points. If you didn\u2019t use all of your",
+    "9 Investment interest. Attach Form 4952 if required. See instructions ",
+    "10 Gifts to"
+   ]
+  },
+  "form-1040-schedule-b": {
+   "id": "form-1040-schedule-b",
+   "label": "Schedule B (Form 1040)",
+   "title": "Interest and Ordinary Dividends",
+   "revision": "2025 Schedule B (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+B\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-b.pdf",
+   "boxes": [
+    "5 Note: If you"
+   ]
+  },
+  "form-1040-schedule-c": {
+   "id": "form-1040-schedule-c",
+   "label": "Schedule C (Form 1040)",
+   "title": "Profit or Loss From Business (Sole Proprietorship)",
+   "revision": "2025 Schedule C (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+C\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-c.pdf",
+   "boxes": [
+    "2 Returns and allowances",
+    "7 Gross income. Add lines 5 and 6",
+    "9 Car and truck expenses",
+    "10 Commissions and fees",
+    "11 Contract labor (see instructions)",
+    "12 Depletion",
+    "13 Depreciation and section 179",
+    "14 Employee benefit programs"
+   ]
+  },
+  "form-1040-schedule-d": {
+   "id": "form-1040-schedule-d",
+   "label": "Schedule D (Form 1040)",
+   "title": "Capital Gains and Losses",
+   "revision": "2025 Schedule D (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+D\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-d.pdf",
+   "boxes": []
+  },
+  "form-1040-schedule-e": {
+   "id": "form-1040-schedule-e",
+   "label": "Schedule E (Form 1040)",
+   "title": "Supplemental Income and Loss",
+   "revision": "2025 Schedule E (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+E\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-e.pdf",
+   "boxes": [
+    "1 Single Family Residence",
+    "3 Vacation/Short-Term Rental",
+    "7 Self-Rental",
+    "2 Multi-Family Residence",
+    "4 Commercial",
+    "8 Other (describe)",
+    "3 Rents received",
+    "4 Royalties received"
+   ]
+  },
+  "form-1040-schedule-eic": {
+   "id": "form-1040-schedule-eic",
+   "label": "Schedule EIC (Form 1040)",
+   "title": "Earned Income Credit",
+   "revision": "2025 Schedule EIC (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+EIC\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-eic.pdf",
+   "boxes": [
+    "1 Child\u2019s name",
+    "2 Child\u2019s SSN",
+    "3 Child\u2019s year of birth",
+    "4a Was the child under age 24 at the end of",
+    "5 Child\u2019s relationship to you",
+    "6 Number of months child lived"
+   ]
+  },
+  "form-1040-schedule-f": {
+   "id": "form-1040-schedule-f",
+   "label": "Schedule F (Form 1040)",
+   "title": "Profit or Loss From Farming",
+   "revision": "2025 Schedule F (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+F\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-f.pdf",
+   "boxes": [
+    "1a Sales of purchased livestock and other resale items (see instructio",
+    "3a Cooperative distributions (Form(s) 1099-PATR)",
+    "4a Agricultural program payments (see instructions)",
+    "5a Commodity Credit Corporation (CCC) loans reported under election",
+    "39a Agricultural program payments",
+    "3b Taxable amount"
+   ]
+  },
+  "form-1040-schedule-h": {
+   "id": "form-1040-schedule-h",
+   "label": "Schedule H (Form 1040)",
+   "title": "Household Employment Taxes",
+   "revision": "2025 Schedule H (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+H\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-h.pdf",
+   "boxes": [
+    "24 Part III"
+   ]
+  },
+  "form-1040-schedule-j": {
+   "id": "form-1040-schedule-j",
+   "label": "Schedule J (Form 1040)",
+   "title": "Income Averaging for Individuals With Income from Farming or Fishing",
+   "revision": "2025 Schedule J (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+J\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-j.pdf",
+   "boxes": []
+  },
+  "form-1040-schedule-r": {
+   "id": "form-1040-schedule-r",
+   "label": "Schedule R (Form 1040)",
+   "title": "Credit for the Elderly or the Disabled",
+   "revision": "2025 Schedule R (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+R\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-r.pdf",
+   "boxes": [
+    "1 You were 65 or older",
+    "1 Head of household, or",
+    "3 Both spouses were 65 or older",
+    "4 Both spouses were under 65, but only one spouse retired on permanent",
+    "5 Both spouses were under 65, and both retired on permanent and total",
+    "7 One spouse was 65 or older, and the other spouse was under 65 and no",
+    "8 Married filing"
+   ]
+  },
+  "form-1040-schedule-se": {
+   "id": "form-1040-schedule-se",
+   "label": "Schedule SE (Form 1040)",
+   "title": "Self-Employment Tax",
+   "revision": "2025 Schedule SE (Form 1040)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+SE\\s*\\(Form\\s+1040\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1040",
+   "source_file": "data/raw/kyotofin_blank/form-1040-schedule-se.pdf",
+   "boxes": [
+    "13 Deduction for one-half of self-employment tax",
+    "3 From Sch. F, line 9; and Sch. K-1 (Form 1065), box 14, code B"
+   ]
+  },
+  "form-1040-ss": {
+   "id": "form-1040-ss",
+   "label": "Form 1040-SS",
+   "title": "U.S. Self-Employment Tax Return (Including the Additional Child Tax Credit for Bona Fide Residents of Puerto Rico)",
+   "revision": "2025 Form 1040-SS",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1040-?SS(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1040-ss.pdf",
+   "boxes": [
+    "4 Household employment taxes. Attach Schedule H (Form 1040)",
+    "5 Additional Medicare Tax. Attach Form 8959",
+    "6a Employee social security and Medicare tax on tips not",
+    "9 Amount paid with request for extension of time to file",
+    "10 Additional child tax credit from Part II, line 19",
+    "11a Additional Medicare Tax withheld. Attach Form 8959",
+    "7 Number of qualifying children from line 2 x $2,200",
+    "8 Number of other dependents, including children who are not under age"
+   ]
+  },
+  "form-1040-x": {
+   "id": "form-1040-x",
+   "label": "Form 1040-X",
+   "title": "Amended U.S. Individual Income Tax Return",
+   "revision": "Form 1040-X (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1040-?X(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1040-x.pdf",
+   "boxes": [
+    "1 Adjusted gross income. If a net operating loss (NOL) carryback is",
+    "2 Itemized deductions or standard deduction",
+    "4a Qualified business income deduction",
+    "5 Tax Liability",
+    "6 Tax. Enter method(s) used to figure tax. See instructions:",
+    "7 Nonrefundable credits. If a general business credit carryback",
+    "17 Refund or Amount You Owe",
+    "27 Other dependents"
+   ]
+  },
+  "form-1041-schedule-k-1": {
+   "id": "form-1041-schedule-k-1",
+   "label": "Schedule K-1 (Form 1041)",
+   "title": "Beneficiary's Share of Income, Deductions, Credits, etc.",
+   "revision": "2025 Schedule K-1 (Form 1041)",
+   "omb": [
+    "1545-0092"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-1\\s*\\(Form\\s+1041\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1041",
+   "source_file": "data/raw/kyotofin_blank/form-1041-schedule-k-1.pdf",
+   "boxes": []
+  },
+  "form-1042-s": {
+   "id": "form-1042-s",
+   "label": "Form 1042-S",
+   "title": "Foreign Person's U.S. Source Income Subject to Withholding",
+   "revision": "2026 Form 1042-S",
+   "omb": [
+    "1545-0096"
+   ],
+   "aliases": [
+    "\\bForm\\s+1042-?S(?![\\w-])",
+    "(?<![\\w-])1042-?S(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1042-s.pdf",
+   "boxes": [
+    "1 Income 2 Gross income 3 Chapter indicator. Enter \u201c3\u201d or \u201c4\u201d",
+    "13i Recipient\u2019s U.S. TIN, if any",
+    "13j Ch. 3 status code",
+    "3a Exemption code",
+    "13k Ch. 4 status code",
+    "3b Tax rate",
+    "13l Recipient\u2019s GIIN",
+    "13m Recipient\u2019s FTIN, if any"
+   ]
+  },
+  "form-1065-schedule-d": {
+   "id": "form-1065-schedule-d",
+   "label": "Schedule D (Form 1065)",
+   "title": "Capital Gains and Losses",
+   "revision": "2025 Schedule D (Form 1065)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+D\\s*\\(Form\\s+1065\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1065",
+   "source_file": "data/raw/kyotofin_blank/form-1065-schedule-d.pdf",
+   "boxes": []
+  },
+  "form-1065-schedule-k-1": {
+   "id": "form-1065-schedule-k-1",
+   "label": "Schedule K-1 (Form 1065)",
+   "title": "Partner's Share of Income, Deductions, Credits, etc.",
+   "revision": "2025 Schedule K-1 (Form 1065)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-1\\s*\\(Form\\s+1065\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1065",
+   "source_file": "data/raw/kyotofin_blank/form-1065-schedule-k-1.pdf",
+   "boxes": [
+    "14 Self-employment earnings (loss)",
+    "17 Alternative minimum tax (AMT) items",
+    "18 Tax-exempt income and",
+    "19 Distributions",
+    "21 Foreign taxes paid or accrued",
+    "20 Other information"
+   ]
+  },
+  "form-1095-a": {
+   "id": "form-1095-a",
+   "label": "Form 1095-A",
+   "title": "Health Insurance Marketplace Statement",
+   "revision": "2025 Form 1095-A",
+   "omb": [
+    "1545-2232"
+   ],
+   "aliases": [
+    "\\bForm\\s+1095-?A(?![\\w-])",
+    "(?<![\\w-])1095-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1095-a.pdf",
+   "boxes": [
+    "1 Marketplace identifier",
+    "2 Marketplace-assigned policy number",
+    "3 Policy issuer\u2019s name",
+    "5 Recipient\u2019s SSN",
+    "6 Recipient\u2019s date of birth",
+    "7 Recipient\u2019s spouse\u2019s name",
+    "8 Recipient\u2019s spouse\u2019s SSN",
+    "9 Recipient\u2019s spouse\u2019s date of birth"
+   ]
+  },
+  "form-1095-b": {
+   "id": "form-1095-b",
+   "label": "Form 1095-B",
+   "title": "Health Coverage",
+   "revision": "2025 Form 1095-B",
+   "omb": [
+    "1545-2252"
+   ],
+   "aliases": [
+    "\\bForm\\s+1095-?B(?![\\w-])",
+    "(?<![\\w-])1095-?B(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1095-b.pdf",
+   "boxes": [
+    "1 Name of responsible individual\u2013First name, middle name, last name",
+    "2 Social security number (SSN) or other TIN",
+    "3 Date of birth (if SSN or other TIN is not available)",
+    "9 Reserved",
+    "10 Employer name",
+    "12 Street address (including room or suite no.)",
+    "18 Contact telephone number",
+    "4 Street address (including apartment no.)"
+   ]
+  },
+  "form-1095-c": {
+   "id": "form-1095-c",
+   "label": "Form 1095-C",
+   "title": "Employer-Provided Health Insurance Offer and Coverage",
+   "revision": "2025 Form 1095-C",
+   "omb": [
+    "1545-2251"
+   ],
+   "aliases": [
+    "\\bForm\\s+1095-?C(?![\\w-])",
+    "(?<![\\w-])1095-?C(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1095-c.pdf",
+   "boxes": [
+    "1 Name of employee (first name, middle initial, last name)",
+    "2 Social security number (SSN)",
+    "7 Name of employer",
+    "14 Offer of",
+    "15 Employee",
+    "16 Section 4980H",
+    "17 ZIP Code",
+    "9 Street address (including room or suite no.)"
+   ]
+  },
+  "form-1097-btc": {
+   "id": "form-1097-btc",
+   "label": "Form 1097-BTC",
+   "title": "Bond Tax Credit",
+   "revision": "Form 1097-BTC (Rev. April 2025)",
+   "omb": [
+    "1545-2197"
+   ],
+   "aliases": [
+    "\\bForm\\s+1097-?BTC(?![\\w-])",
+    "(?<![\\w-])1097-?BTC(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1097-btc.pdf",
+   "boxes": [
+    "2b Unique identifier",
+    "3 Bond type",
+    "6 Comments",
+    "4 RECIPIENT\u2019S name",
+    "5b February",
+    "5i September",
+    "5k November",
+    "5l December"
+   ]
+  },
+  "form-1098": {
+   "id": "form-1098",
+   "label": "Form 1098",
+   "title": "Mortgage Interest Statement",
+   "revision": "Form 1098 (Rev. April 2025)",
+   "omb": [
+    "1545-1380"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098(?![\\w-])",
+    "(?<![\\w-])1098(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1098--2025.pdf",
+   "boxes": [
+    "1 Mortgage interest received from payer(s)/borrower(s)",
+    "2 Outstanding mortgage",
+    "3 Mortgage origination date",
+    "4 Refund of overpaid",
+    "5 Mortgage insurance",
+    "6 Points paid on purchase of principal residence",
+    "8 Address or description of property securing mortgage (see",
+    "9 Number of properties securing the"
+   ]
+  },
+  "form-1098-c": {
+   "id": "form-1098-c",
+   "label": "Form 1098-C",
+   "title": "Contributions of Motor Vehicles, Boats, and Airplanes",
+   "revision": "Form 1098-C (Rev. April 2025)",
+   "omb": [
+    "1545-1959"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098-?C(?![\\w-])",
+    "(?<![\\w-])1098-?C(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1098-c.pdf",
+   "boxes": [
+    "1 Date of contribution",
+    "2a Odometer mileage",
+    "3 Vehicle or other identification number",
+    "4c Gross proceeds from sale (see instructions)",
+    "6a Did you provide goods or services in exchange for the vehicle?",
+    "6b Value of goods and services provided in exchange for the vehicle",
+    "4b Date of sale"
+   ]
+  },
+  "form-1098-e": {
+   "id": "form-1098-e",
+   "label": "Form 1098-E",
+   "title": "Student Loan Interest Statement",
+   "revision": "2025 Form 1098-E",
+   "omb": [
+    "1545-1576"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098-?E(?![\\w-])",
+    "(?<![\\w-])1098-?E(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1098e--2025.pdf",
+   "boxes": [
+    "1 Student loan interest received by lender"
+   ]
+  },
+  "form-1098-f": {
+   "id": "form-1098-f",
+   "label": "Form 1098-F",
+   "title": "Fines, Penalties, and Other Amounts",
+   "revision": "Form 1098-F (Rev. April 2025)",
+   "omb": [
+    "1545-2284"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098-?F(?![\\w-])",
+    "(?<![\\w-])1098-?F(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1098-f.pdf",
+   "boxes": [
+    "2 Amount to be paid for",
+    "3 Restitution/remediation",
+    "5 Date of order/agreement",
+    "4 Compliance amount",
+    "6 Court or entity",
+    "7 Case number",
+    "8 Case name or names of parties to suit, order, or agreement"
+   ]
+  },
+  "form-1098-q": {
+   "id": "form-1098-q",
+   "label": "Form 1098-Q",
+   "title": "Qualified Longevity Annuity Contract Information",
+   "revision": "Form 1098-Q (Rev. April 2025)",
+   "omb": [
+    "1545-2234"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098-?Q(?![\\w-])",
+    "(?<![\\w-])1098-?Q(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1098-q.pdf",
+   "boxes": [
+    "1a Annuity amount on start date  For calendar year  Information",
+    "1b Annuity start date",
+    "4 FMV of QLAC",
+    "5b February",
+    "5i September",
+    "5k November",
+    "5l December"
+   ]
+  },
+  "form-1098-t": {
+   "id": "form-1098-t",
+   "label": "Form 1098-T",
+   "title": "Tuition Statement",
+   "revision": "2025 Form 1098-T",
+   "omb": [
+    "1545-1574"
+   ],
+   "aliases": [
+    "\\bForm\\s+1098-?T(?![\\w-])",
+    "(?<![\\w-])1098-?T(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1098t--2025.pdf",
+   "boxes": [
+    "4 Adjustments made for a",
+    "5 Scholarships or grants",
+    "6 Adjustments to",
+    "10 Ins. contract reimb./refund"
+   ]
+  },
+  "form-1099-a": {
+   "id": "form-1099-a",
+   "label": "Form 1099-A",
+   "title": "Acquisition or Abandonment of Secured Property",
+   "revision": "Form 1099-A (Rev. April 2025)",
+   "omb": [
+    "1545-0877"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?A(?![\\w-])",
+    "(?<![\\w-])1099-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-a.pdf",
+   "boxes": [
+    "1 Date of lender\u2019s acquisition or 2 Balance of principal",
+    "6 Description of property",
+    "4 Fair market value of property information and is being",
+    "4 Fair market value of property"
+   ]
+  },
+  "form-1099-b": {
+   "id": "form-1099-b",
+   "label": "Form 1099-B",
+   "title": "Proceeds From Broker and Barter Exchange Transactions",
+   "revision": "2025 Form 1099-B",
+   "omb": [
+    "1545-0715"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?B(?![\\w-])",
+    "(?<![\\w-])1099-?B(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099b--2025.pdf",
+   "boxes": [
+    "1a Description of property (Example: 100 sh. XYZ Co.)",
+    "2 Short-term gain or loss",
+    "4 Federal income tax withheld 5 Check if noncovered",
+    "8 Profit or (loss) realized in",
+    "9 Unrealized profit or (loss) on",
+    "10 Unrealized profit or (loss) on 11 Aggregate profit or (loss)",
+    "13 Bartering",
+    "4 Federal income tax withheld 5 If checked, noncovered"
+   ]
+  },
+  "form-1099-c": {
+   "id": "form-1099-c",
+   "label": "Form 1099-C",
+   "title": "Cancellation of Debt",
+   "revision": "Form 1099-C (Rev. April 2025)",
+   "omb": [
+    "1545-1424"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?C(?![\\w-])",
+    "(?<![\\w-])1099-?C(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-c.pdf",
+   "boxes": [
+    "1 Date of identifiable event",
+    "2 Amount of debt discharged",
+    "3 Interest, if included in box 2",
+    "4 Debt description",
+    "6 Identifiable event code",
+    "7 Fair market value of property"
+   ]
+  },
+  "form-1099-cap": {
+   "id": "form-1099-cap",
+   "label": "Form 1099-CAP",
+   "title": "Changes in Corporate Control and Capital Structure",
+   "revision": "Form 1099-CAP (Rev. April 2025)",
+   "omb": [
+    "1545-1814"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?CAP(?![\\w-])",
+    "(?<![\\w-])1099-?CAP(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-cap.pdf",
+   "boxes": [
+    "1 Date of sale or exchange",
+    "2 Aggregate amount rec\u2019d*",
+    "3 No. of shares exchanged",
+    "4 Classes of stock exchanged"
+   ]
+  },
+  "form-1099-da": {
+   "id": "form-1099-da",
+   "label": "Form 1099-DA",
+   "title": "Digital Asset Proceeds from Broker Transactions",
+   "revision": "2026 Form 1099-DA",
+   "omb": [
+    "1545-2330"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?DA(?![\\w-])",
+    "(?<![\\w-])1099-?DA(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-da.pdf",
+   "boxes": [
+    "1a Code for digital asset",
+    "1b Name of digital asset",
+    "1c Number of units",
+    "6 Gain or loss:",
+    "11c Aggregate gross proceeds of",
+    "12a Number of units transferred in",
+    "1d Date acquired",
+    "1e Date sold or disposed"
+   ]
+  },
+  "form-1099-div": {
+   "id": "form-1099-div",
+   "label": "Form 1099-DIV",
+   "title": "Dividends and Distributions",
+   "revision": "Form 1099-DIV (Rev. January 2024)",
+   "omb": [
+    "1545-0110"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?DIV(?![\\w-])",
+    "(?<![\\w-])1099-?DIV(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099div--2024.pdf",
+   "boxes": [
+    "2b Unrecap. Sec. 1250 gain",
+    "2e Section 897 ordinary dividends",
+    "2f Section 897 capital gain",
+    "3 Nondividend distributions",
+    "5 Section 199A dividends",
+    "8 Foreign country or U.S. possession",
+    "9 Cash liquidation distributions 10 Noncash liquidation distributions",
+    "11 FATCA filing"
+   ]
+  },
+  "form-1099-g": {
+   "id": "form-1099-g",
+   "label": "Form 1099-G",
+   "title": "Certain Government Payments",
+   "revision": "Form 1099-G (Rev. March 2024)",
+   "omb": [
+    "1545-0120"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?G(?![\\w-])",
+    "(?<![\\w-])1099-?G(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099g--2024.pdf",
+   "boxes": [
+    "1 Unemployment compensation OMB No. 1545-0120",
+    "2 State or local income tax",
+    "3 Box 2 amount is for tax year",
+    "5 RTAA payments",
+    "6 Taxable grants",
+    "7 Agriculture payments",
+    "9 Market gain",
+    "10b State identification no. 11 State income tax withheld"
+   ]
+  },
+  "form-1099-h": {
+   "id": "form-1099-h",
+   "label": "Form 1099-H",
+   "title": "Health Coverage Tax Credit (HCTC) Advance Payments",
+   "revision": "Form 1099-H (Rev. April 2025)",
+   "omb": [
+    "1545-1813"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?H(?![\\w-])",
+    "(?<![\\w-])1099-?H(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-h.pdf",
+   "boxes": [
+    "1 Amount of HCTC advance payments OMB No. 1545-1813",
+    "2 No. of mos. HCTC",
+    "2 No. of mos. of HCTC advance"
+   ]
+  },
+  "form-1099-int": {
+   "id": "form-1099-int",
+   "label": "Form 1099-INT",
+   "title": "Interest Income",
+   "revision": "Form 1099-INT (Rev. January 2024)",
+   "omb": [
+    "1545-0112"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?INT(?![\\w-])",
+    "(?<![\\w-])1099-?INT(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099int--2024.pdf",
+   "boxes": [
+    "3 Interest on U.S. Savings Bonds and Treasury obligations",
+    "4 Federal income tax withheld 5 Investment expenses",
+    "7 Foreign country or U.S. territory",
+    "8 Tax-exempt interest",
+    "9 Specified private activity bond",
+    "11 Bond premium",
+    "12 Bond premium on Treasury obligations 13 Bond premium on tax-exempt ",
+    "15 State 16 State identification no. 17 State tax withheld"
+   ]
+  },
+  "form-1099-k": {
+   "id": "form-1099-k",
+   "label": "Form 1099-K",
+   "title": "Payment Card and Third Party Network Transactions",
+   "revision": "Form 1099-K (Rev. March 2024)",
+   "omb": [
+    "1545-2205"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?K(?![\\w-])",
+    "(?<![\\w-])1099-?K(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099k--2024.pdf",
+   "boxes": [
+    "1a Gross amount of payment",
+    "1b Card Not Present",
+    "2 Merchant category code",
+    "3 Number of payment",
+    "4 Federal income tax",
+    "7 State identification no",
+    "8 State income tax withheld",
+    "5b February"
+   ]
+  },
+  "form-1099-ls": {
+   "id": "form-1099-ls",
+   "label": "Form 1099-LS",
+   "title": "Reportable Life Insurance Sale",
+   "revision": "Form 1099-LS (Rev. April 2025)",
+   "omb": [
+    "1545-2281"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?LS(?![\\w-])",
+    "(?<![\\w-])1099-?LS(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-ls.pdf",
+   "boxes": [
+    "1 Amount paid to payment",
+    "2 Date of sale"
+   ]
+  },
+  "form-1099-ltc": {
+   "id": "form-1099-ltc",
+   "label": "Form 1099-LTC",
+   "title": "Long-Term Care and Accelerated Death Benefits",
+   "revision": "Form 1099-LTC (Rev. April 2025)",
+   "omb": [
+    "1545-1519"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?LTC(?![\\w-])",
+    "(?<![\\w-])1099-?LTC(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-ltc.pdf",
+   "boxes": [
+    "1 Gross long-term care",
+    "2 Accelerated death benefits",
+    "4 Qualified contract"
+   ]
+  },
+  "form-1099-misc": {
+   "id": "form-1099-misc",
+   "label": "Form 1099-MISC",
+   "title": "Miscellaneous Information",
+   "revision": "Form 1099-MISC (Rev. April 2025)",
+   "omb": [
+    "1545-0115"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?MISC(?![\\w-])",
+    "(?<![\\w-])1099-?MISC(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099msc--2025.pdf",
+   "boxes": [
+    "5 Fishing boat proceeds",
+    "6 Medical and health care",
+    "7 Payer made direct sales",
+    "8 Substitute payments in lieu",
+    "9 Crop insurance proceeds",
+    "10 Gross proceeds paid to an",
+    "11 Fish purchased for resale",
+    "12 Section 409A deferrals"
+   ]
+  },
+  "form-1099-nec": {
+   "id": "form-1099-nec",
+   "label": "Form 1099-NEC",
+   "title": "Nonemployee Compensation",
+   "revision": "Form 1099-NEC (Rev. April 2025)",
+   "omb": [
+    "1545-0116"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?NEC(?![\\w-])",
+    "(?<![\\w-])1099-?NEC(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099nec--2025.pdf",
+   "boxes": [
+    "1 Nonemployee compensation",
+    "2 Payer made direct sales totaling $5,000 or more of",
+    "3 Excess golden parachute payments",
+    "6 State/Payer\u2019s state no",
+    "7 State income",
+    "5 State tax withheld",
+    "4 Federal income tax withheld"
+   ]
+  },
+  "form-1099-oid": {
+   "id": "form-1099-oid",
+   "label": "Form 1099-OID",
+   "title": "Original Issue Discount",
+   "revision": "Form 1099-OID (Rev. January 2024)",
+   "omb": [
+    "1545-0117"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?OID(?![\\w-])",
+    "(?<![\\w-])1099-?OID(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-oid.pdf",
+   "boxes": [
+    "1 Original issue discount for",
+    "2 Other periodic interest",
+    "6 Acquisition premium",
+    "7 Description",
+    "8 Original issue discount on",
+    "9 Investment expenses",
+    "11 Tax-exempt OID",
+    "12 State 13 State identification no. 14 State tax withheld"
+   ]
+  },
+  "form-1099-patr": {
+   "id": "form-1099-patr",
+   "label": "Form 1099-PATR",
+   "title": "Taxable Distributions Received From Cooperatives",
+   "revision": "Form 1099-PATR (Rev. April 2025)",
+   "omb": [
+    "1545-0118"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?PATR(?![\\w-])",
+    "(?<![\\w-])1099-?PATR(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-patr.pdf",
+   "boxes": [
+    "1 Patronage dividends",
+    "2 Nonpatronage distributions Form 1099-PATR",
+    "3 Per-unit retain allocations",
+    "5 Redeemed nonqualified notices",
+    "6 Section 199A(g) deduction",
+    "7 Qualified payments",
+    "8 Section 199A(a) qual. items",
+    "9 Section 199A(a) SSTB items"
+   ]
+  },
+  "form-1099-q": {
+   "id": "form-1099-q",
+   "label": "Form 1099-Q",
+   "title": "Payments From Qualified Education Programs (Under Sections 529 and 530)",
+   "revision": "Form 1099-Q (Rev. April 2025)",
+   "omb": [
+    "1545-1760"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?Q(?![\\w-])",
+    "(?<![\\w-])1099-?Q(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-q.pdf",
+   "boxes": [
+    "2 Earnings",
+    "4 Type of transfer:",
+    "5 Distribution is from:",
+    "1 Gross distribution"
+   ]
+  },
+  "form-1099-r": {
+   "id": "form-1099-r",
+   "label": "Form 1099-R",
+   "title": "Distributions From Pensions, Annuities, Retirement or Profit-Sharing Plans, IRAs, Insurance Contracts, etc.",
+   "revision": "2025 Form 1099-R",
+   "omb": [
+    "1545-0119"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?R(?![\\w-])",
+    "(?<![\\w-])1099-?R(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099r--2025.pdf",
+   "boxes": [
+    "3 Capital gain (included in 4 Federal income tax",
+    "5 Employee contributions/ 6 Net unrealized",
+    "7 Distribution",
+    "10 Amount allocable to IRR",
+    "15 State/Payer\u2019s state no. 16 State distribution",
+    "17 Local tax withheld",
+    "19 Local distribution",
+    "18 Name of locality"
+   ]
+  },
+  "form-1099-s": {
+   "id": "form-1099-s",
+   "label": "Form 1099-S",
+   "title": "Proceeds From Real Estate Transactions",
+   "revision": "Form 1099-S (Rev. December 2026)",
+   "omb": [
+    "1545-0997"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?S(?![\\w-])",
+    "(?<![\\w-])1099-?S(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-s.pdf",
+   "boxes": [
+    "1 Date of closing",
+    "2b Cash gross proceeds",
+    "2c Digital asset gross",
+    "3 Address (including city, state, and ZIP code) or legal",
+    "4 Buyer\u2019s part of real estate tax",
+    "8a Code for digital asset received, or to be received, as consideratio",
+    "8b Name of digital asset received, or to be received, as consideration",
+    "8d Date digital asset received, or to be received, as consideration"
+   ]
+  },
+  "form-1099-sa": {
+   "id": "form-1099-sa",
+   "label": "Form 1099-SA",
+   "title": "Distributions From an HSA, Archer MSA, or Medicare Advantage MSA",
+   "revision": "Form 1099-SA (Rev. April 2025)",
+   "omb": [
+    "1545-1517"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?SA(?![\\w-])",
+    "(?<![\\w-])1099-?SA(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_f1099sa--2025.pdf",
+   "boxes": [
+    "2 Earnings on excess cont",
+    "3 Distribution code",
+    "4 FMV on date of death",
+    "1 Gross distribution"
+   ]
+  },
+  "form-1099-sb": {
+   "id": "form-1099-sb",
+   "label": "Form 1099-SB",
+   "title": "Seller's Investment in Life Insurance Contract",
+   "revision": "Form 1099-SB (Rev. April 2025)",
+   "omb": [
+    "1545-2281"
+   ],
+   "aliases": [
+    "\\bForm\\s+1099-?SB(?![\\w-])",
+    "(?<![\\w-])1099-?SB(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1099-sb.pdf",
+   "boxes": [
+    "1 Investment in contract",
+    "2 Surrender amount"
+   ]
+  },
+  "form-1116": {
+   "id": "form-1116",
+   "label": "Form 1116",
+   "title": "Foreign Tax Credit (Individual, Estate, or Trust)",
+   "revision": "2025 Form 1116",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1116(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1116.pdf",
+   "boxes": []
+  },
+  "form-1116-schedule-b": {
+   "id": "form-1116-schedule-b",
+   "label": "Schedule B (Form 1116)",
+   "title": "Foreign Tax Carryover Reconciliation Schedule",
+   "revision": "Schedule B (Form 1116) (Rev. December 2022)",
+   "omb": [
+    "1545-0121"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+B\\s*\\(Form\\s+1116\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1116",
+   "source_file": "data/raw/kyotofin_blank/form-1116-schedule-b.pdf",
+   "boxes": []
+  },
+  "form-1116-schedule-c": {
+   "id": "form-1116-schedule-c",
+   "label": "Schedule C (Form 1116)",
+   "title": "Foreign Tax Redeterminations",
+   "revision": "Schedule C (Form 1116) (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+C\\s*\\(Form\\s+1116\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1116",
+   "source_file": "data/raw/kyotofin_blank/form-1116-schedule-c.pdf",
+   "boxes": []
+  },
+  "form-1118": {
+   "id": "form-1118",
+   "label": "Form 1118",
+   "title": "Foreign Tax Credit\u2014Corporations",
+   "revision": "Form 1118 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+1118(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1118.pdf",
+   "boxes": [
+    "2 Exclusive apportionment (50%) to either:",
+    "3 Remaining R&E deductions to be apportioned (line 1",
+    "6 Foreign source gross intangible income/related gross",
+    "3 Apportionment among statutory",
+    "2 Apportionment among statutory groupings",
+    "3 Important: See Computer-Generated Schedule H in the instructions"
+   ]
+  },
+  "form-1118-schedule-i": {
+   "id": "form-1118-schedule-i",
+   "label": "Schedule I (Form 1118)",
+   "title": "Reduction of Foreign Oil and Gas Taxes",
+   "revision": "Schedule I (Form 1118) (Rev. December 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+I\\s*\\(Form\\s+1118\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1118",
+   "source_file": "data/raw/kyotofin_blank/form-1118-schedule-i.pdf",
+   "boxes": []
+  },
+  "form-1118-schedule-j": {
+   "id": "form-1118-schedule-j",
+   "label": "Schedule J (Form 1118)",
+   "title": "Adjustments to Separate Limitation Income (Loss) Categories for Determining Numerators of Limitation Fractions, Year-End Recharacterization Balances, and Overall Foreign and Domestic Loss Account Balances",
+   "revision": "Schedule J (Form 1118) (Rev. December 2020)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+J\\s*\\(Form\\s+1118\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1118",
+   "source_file": "data/raw/kyotofin_blank/form-1118-schedule-j.pdf",
+   "boxes": [
+    "1 Income or (loss) before adjustments",
+    "2 Allocation of separate limitation losses:",
+    "3 Subtotal\u2014Combine lines 1 through 2e",
+    "4 Allocation of overall foreign losses",
+    "5 Allocation of domestic losses",
+    "6 Subtotal\u2014Combine lines 3 through 5",
+    "7 Recapture of overall foreign losses",
+    "8 Subtotal\u2014Combine lines 6 and 7"
+   ]
+  },
+  "form-1118-schedule-k": {
+   "id": "form-1118-schedule-k",
+   "label": "Schedule K (Form 1118)",
+   "title": "Foreign Tax Carryover Reconciliation Schedule",
+   "revision": "Schedule K (Form 1118) (Rev. December 2018)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\s*\\(Form\\s+1118\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1118",
+   "source_file": "data/raw/kyotofin_blank/form-1118-schedule-k.pdf",
+   "boxes": []
+  },
+  "form-1118-schedule-l": {
+   "id": "form-1118-schedule-l",
+   "label": "Schedule L (Form 1118)",
+   "title": "Foreign Tax Redeterminations",
+   "revision": "Schedule L (Form 1118) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+L\\s*\\(Form\\s+1118\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1118",
+   "source_file": "data/raw/kyotofin_blank/form-1118-schedule-l.pdf",
+   "boxes": []
+  },
+  "form-1120-s-schedule-k-1": {
+   "id": "form-1120-s-schedule-k-1",
+   "label": "Schedule K-1 (Form 1120-S)",
+   "title": "Shareholder\u2019s Share of Income, Deductions, Credits, etc.",
+   "revision": "2025 Schedule K-1 (Form 1120-S)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-1\\s*\\(Form\\s+1120-?S\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-1120-s",
+   "source_file": "data/raw/kyotofin_blank/form-1120-s-schedule-k-1.pdf",
+   "boxes": [
+    "16 Items affecting shareholder basis",
+    "1 Ordinary business income (loss)",
+    "2 Net rental real estate income (loss)",
+    "3 Other net rental income (loss)",
+    "15 Alternative minimum tax (AMT) items",
+    "7 Net short-term capital gain (loss)",
+    "8a Net long-term capital gain (loss)",
+    "8b Collectibles (28%) gain (loss)"
+   ]
+  },
+  "form-1310": {
+   "id": "form-1310",
+   "label": "Form 1310",
+   "title": "Statement of Person Claiming Refund Due a Deceased Taxpayer",
+   "revision": "Form 1310 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+1310(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-1310.pdf",
+   "boxes": []
+  },
+  "form-172": {
+   "id": "form-172",
+   "label": "Form 172",
+   "title": "Net Operating Losses (NOLs)",
+   "revision": "Form 172 (December 2024)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+172(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-172.pdf",
+   "boxes": []
+  },
+  "form-2106": {
+   "id": "form-2106",
+   "label": "Form 2106",
+   "title": "Employee Business Expenses",
+   "revision": "2025 Form 2106",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2106(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2106.pdf",
+   "boxes": [
+    "7 Step 3 Figure Expenses To Deduct",
+    "13 Business miles included on line 12",
+    "14 Percent of business use. Divide line 13 by line 12",
+    "15 Average daily roundtrip commuting distance",
+    "16 Commuting miles included on line 12",
+    "18 Was your vehicle available for personal use during off-duty hours?",
+    "20 Do you have evidence to support your deduction?",
+    "22 Section C\u2014Actual Expenses"
+   ]
+  },
+  "form-2120": {
+   "id": "form-2120",
+   "label": "Form 2120",
+   "title": "Multiple Support Declaration",
+   "revision": "Form 2120 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2120(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2120.pdf",
+   "boxes": []
+  },
+  "form-2210": {
+   "id": "form-2210",
+   "label": "Form 2210",
+   "title": "Underpayment of Estimated Tax by Individuals, Estates, and Trusts",
+   "revision": "2025 Form 2210",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2210(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2210.pdf",
+   "boxes": [
+    "10 Required installments. If box C in Part II applies,",
+    "11 Estimated tax paid and tax withheld (see the",
+    "17 Underpayment. If line 10 is equal to or more than line",
+    "18 Overpayment. If line 15 is more than line 10,",
+    "2 Annualization amounts. (Estates and trusts, see instructions.)",
+    "3 Annualized income. Multiply line 1 by line 2",
+    "5 Annualization amounts",
+    "7 In each column, enter the amount of your standard"
+   ]
+  },
+  "form-2210-f": {
+   "id": "form-2210-f",
+   "label": "Form 2210-F",
+   "title": "Underpayment of Estimated Tax by Farmers and Fishers",
+   "revision": "2025 Form 2210-F",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2210-?F(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2210-f.pdf",
+   "boxes": [
+    "13 Part III"
+   ]
+  },
+  "form-2350": {
+   "id": "form-2350",
+   "label": "Form 2350",
+   "title": "Application for Extension of Time To File U.S. Income Tax Return",
+   "revision": "2025 Form 2350",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2350(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2350.pdf",
+   "boxes": []
+  },
+  "form-2439": {
+   "id": "form-2439",
+   "label": "Form 2439",
+   "title": "Notice to Shareholder of Undistributed Long-Term Capital Gains",
+   "revision": "Form 2439 (Rev. November 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+2439(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2439.pdf",
+   "boxes": [
+    "2 Tax paid by the RIC or REIT on the box 1a gains",
+    "1c Section 1202 gain",
+    "1d Collectibles (28%) gain",
+    "1b Unrecaptured section 1250 gain"
+   ]
+  },
+  "form-2441": {
+   "id": "form-2441",
+   "label": "Form 2441",
+   "title": "Child and Dependent Care Expenses",
+   "revision": "2025 Form 2441",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2441(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2441.pdf",
+   "boxes": []
+  },
+  "form-2555": {
+   "id": "form-2555",
+   "label": "Form 2555",
+   "title": "Foreign Earned Income",
+   "revision": "2025 Form 2555",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+2555(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-2555.pdf",
+   "boxes": [
+    "1 Your foreign address (including country)",
+    "2 Your occupation",
+    "3 Employer\u2019s name",
+    "4a Employer\u2019s U.S. address",
+    "5 Employer is (check",
+    "7 Of what country are you a citizen/national?",
+    "9 List your tax home(s) during your tax year and date(s) established"
+   ]
+  },
+  "form-3115": {
+   "id": "form-3115",
+   "label": "Form 3115",
+   "title": "Application for Change in Accounting Method",
+   "revision": "Form 3115 (Rev. December 2022)",
+   "omb": [
+    "1545-2070"
+   ],
+   "aliases": [
+    "\\bForm\\s+3115(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3115.pdf",
+   "boxes": []
+  },
+  "form-3468": {
+   "id": "form-3468",
+   "label": "Form 3468",
+   "title": "Investment Credit",
+   "revision": "2025 Form 3468",
+   "omb": [
+    "1545-0155"
+   ],
+   "aliases": [
+    "\\bForm\\s+3468(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3468.pdf",
+   "boxes": [
+    "3a Type (solar, clean hydrogen, rehabilitation, etc.):",
+    "3 Part V  Clean Electricity Investment Credit Under Section 48E",
+    "2 Section B\u2014Solar Energy Credit (see instructions)",
+    "6 Section D\u2014Qualified Microturbine Property (see instructions)",
+    "10 Section F\u2014Qualified Small Wind Energy Property (see instructions)",
+    "14 Section H\u2014Geothermal Heat Pump Systems (see instructions)",
+    "18 Section J\u2014Qualified Biogas Property (see instructions)",
+    "1 MW (as measured in ac), or meet an exception under section 45(b)(10)"
+   ]
+  },
+  "form-3800": {
+   "id": "form-3800",
+   "label": "Form 3800",
+   "title": "General Business Credit",
+   "revision": "2025 Form 3800",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+3800(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3800.pdf",
+   "boxes": [
+    "6 Part II Figuring Credit Allowed After Limitations",
+    "37 Section D\u2014Credits Allowed After Limitations",
+    "10a Foreign tax credit"
+   ]
+  },
+  "form-3903": {
+   "id": "form-3903",
+   "label": "Form 3903",
+   "title": "Moving Expenses",
+   "revision": "2025 Form 3903",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+3903(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3903.pdf",
+   "boxes": []
+  },
+  "form-3921": {
+   "id": "form-3921",
+   "label": "Form 3921",
+   "title": "Exercise Of an Incentive Stock Option Under Section 422(b)",
+   "revision": "Form 3921 (Rev. April 2025)",
+   "omb": [
+    "1545-2129"
+   ],
+   "aliases": [
+    "\\bForm\\s+3921(?![\\w-])",
+    "(?<![\\w-])3921(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3921.pdf",
+   "boxes": [
+    "3 Exercise price per share",
+    "1 Date option granted",
+    "2 Date option exercised",
+    "4 Fair market value per share",
+    "5 No. of shares transferred"
+   ]
+  },
+  "form-3922": {
+   "id": "form-3922",
+   "label": "Form 3922",
+   "title": "Transfer of Stock Acquired Through An Employee Stock Purchase Plan Under Section 423(c)",
+   "revision": "Form 3922 (Rev. April 2025)",
+   "omb": [
+    "1545-2129"
+   ],
+   "aliases": [
+    "\\bForm\\s+3922(?![\\w-])",
+    "(?<![\\w-])3922(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-3922.pdf",
+   "boxes": [
+    "5 Exercise price paid per share",
+    "7 Date legal title transferred",
+    "8 Exercise price per share determined as if the option was",
+    "1 Date option granted",
+    "2 Date option exercised",
+    "3 Fair market value per share",
+    "6 No. of shares transferred"
+   ]
+  },
+  "form-4136": {
+   "id": "form-4136",
+   "label": "Form 4136",
+   "title": "Credit for Federal Tax Paid on Fuels",
+   "revision": "2025 Form 4136",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4136(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4136.pdf",
+   "boxes": []
+  },
+  "form-4137": {
+   "id": "form-4137",
+   "label": "Form 4137",
+   "title": "Social Security and Medicare Tax on Unreported Tip Income",
+   "revision": "2025 Form 4137",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4137(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4137.pdf",
+   "boxes": [
+    "13 General Instructions"
+   ]
+  },
+  "form-4255": {
+   "id": "form-4255",
+   "label": "Form 4255",
+   "title": "Certain Credit Recapture, Excessive Payments, and Penalties",
+   "revision": "Form 4255 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+4255(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4255.pdf",
+   "boxes": []
+  },
+  "form-4547": {
+   "id": "form-4547",
+   "label": "Form 4547",
+   "title": "Trump Account Election(s)",
+   "revision": "Form 4547 (December 2025)",
+   "omb": [
+    "1545-2336"
+   ],
+   "aliases": [
+    "\\bForm\\s+4547(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4547.pdf",
+   "boxes": []
+  },
+  "form-4562": {
+   "id": "form-4562",
+   "label": "Form 4562",
+   "title": "Depreciation and Amortization (Including Information on Listed Property)",
+   "revision": "2025 Form 4562",
+   "omb": [
+    "1545-0172"
+   ],
+   "aliases": [
+    "\\bForm\\s+4562(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4562.pdf",
+   "boxes": [
+    "7 Listed property. Enter the amount from line 29",
+    "20a Class life",
+    "26 Property used more than 50% in a qualified business use:",
+    "27 Property used 50% or less in a qualified business use:",
+    "34 Was the vehicle available for personal",
+    "35 Was the vehicle used primarily by a more",
+    "36 Is another vehicle available for personal use?",
+    "39 Do you treat all use of vehicles by employees as personal use?"
+   ]
+  },
+  "form-4563": {
+   "id": "form-4563",
+   "label": "Form 4563",
+   "title": "Exclusion of Income for Bona Fide Residents of American Samoa",
+   "revision": "Form 4563 (Rev. September 2024)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4563(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4563.pdf",
+   "boxes": [
+    "1 Date bona fide residence began",
+    "2 Type of living quarters in American Samoa",
+    "15 Section references are to the Internal Revenue Code unless"
+   ]
+  },
+  "form-461": {
+   "id": "form-461",
+   "label": "Form 461",
+   "title": "Limitation on Business Losses",
+   "revision": "2025 Form 461",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+461(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-461.pdf",
+   "boxes": [
+    "12 Part III"
+   ]
+  },
+  "form-4684": {
+   "id": "form-4684",
+   "label": "Form 4684",
+   "title": "Casualties and Thefts",
+   "revision": "2025 Form 4684",
+   "omb": [
+    "1545-0177"
+   ],
+   "aliases": [
+    "\\bForm\\s+4684(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4684.pdf",
+   "boxes": [
+    "2 Cost or other basis of each property",
+    "3 Insurance or other reimbursement (whether or not you",
+    "4 Gain from casualty or theft. If line 3 is more than line 2,",
+    "5 Fair market value before casualty or theft",
+    "6 Fair market value after casualty or theft",
+    "20 Cost or adjusted basis of each property",
+    "22 Gain from casualty or theft. If line 21 is more than line 20, enter",
+    "40 Initial investment"
+   ]
+  },
+  "form-4797": {
+   "id": "form-4797",
+   "label": "Form 4797",
+   "title": "Sales of Business Property (Also Involuntary Conversions and Recapture Amounts Under Sections 179 and 280F(b)(2))",
+   "revision": "2025 Form 4797",
+   "omb": [
+    "1545-0184"
+   ],
+   "aliases": [
+    "\\bForm\\s+4797(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4797.pdf",
+   "boxes": [
+    "20 Gross sales price (Note: See line 1a before completing.)",
+    "21 Cost or other basis plus expense of sale",
+    "22 Depreciation (or depletion) allowed or allowable",
+    "23 Adjusted basis. Subtract line 22 from line 21",
+    "33 Section 179 expense deduction or depreciation allowable in prior ye",
+    "34 Recomputed depreciation. See instructions"
+   ]
+  },
+  "form-4835": {
+   "id": "form-4835",
+   "label": "Form 4835",
+   "title": "Farm Rental Income and Expenses",
+   "revision": "2025 Form 4835",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4835(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4835.pdf",
+   "boxes": [
+    "5d Amount deferred from 2024",
+    "21 Pension and profit-sharing",
+    "22 Rent or lease:",
+    "23 Repairs and maintenance",
+    "24 Seeds and plants",
+    "25 Storage and warehousing",
+    "15 Fertilizers and lime",
+    "29 Veterinary, breeding, and"
+   ]
+  },
+  "form-4868": {
+   "id": "form-4868",
+   "label": "Form 4868",
+   "title": "Application for Automatic Extension of Time To File U.S. Individual Income Tax Return",
+   "revision": "2025 Form 4868",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4868(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4868.pdf",
+   "boxes": [
+    "1 Your name(s) (see instructions)",
+    "4 Estimate of total tax liability for 2025",
+    "6 Balance due. Subtract line 5 from line 4",
+    "7 Amount you\u2019re paying (see instructions)",
+    "2 Your social security number",
+    "3 Spouse\u2019s social security number"
+   ]
+  },
+  "form-4952": {
+   "id": "form-4952",
+   "label": "Form 4952",
+   "title": "Investment Interest Expense Deduction",
+   "revision": "2025 Form 4952",
+   "omb": [
+    "1545-0191"
+   ],
+   "aliases": [
+    "\\bForm\\s+4952(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4952.pdf",
+   "boxes": [
+    "6 Part III"
+   ]
+  },
+  "form-4970": {
+   "id": "form-4970",
+   "label": "Form 4970",
+   "title": "Tax on Accumulation Distribution of Trusts",
+   "revision": "2025 Form 4970",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+4970(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4970.pdf",
+   "boxes": [
+    "16 Recomputed taxable income (add lines 14 and 15)",
+    "17 Income tax on amounts on line 16",
+    "18 Income tax before credits on line 14 income",
+    "19 Additional tax before credits (subtract line 18 from line 17)",
+    "20 Tax credit adjustment",
+    "22 Alternative minimum tax adjustments"
+   ]
+  },
+  "form-4972": {
+   "id": "form-4972",
+   "label": "Form 4972",
+   "title": "Tax on Lump-Sum Distributions",
+   "revision": "2025 Form 4972",
+   "omb": [
+    "1545-0193"
+   ],
+   "aliases": [
+    "\\bForm\\s+4972(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-4972.pdf",
+   "boxes": []
+  },
+  "form-5074": {
+   "id": "form-5074",
+   "label": "Form 5074",
+   "title": "Allocation of Individual Income Tax to Guam or the Commonwealth of the Northern Mariana Islands (CNMI)",
+   "revision": "2025 Form 5074",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+5074(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5074.pdf",
+   "boxes": [
+    "1 Wages, salaries, tips, etc",
+    "2 Taxable interest",
+    "4 Taxable refunds, credits, or offsets of local Guam or CNMI income ta",
+    "6 Business income or (loss)",
+    "7 Capital gain or (loss)",
+    "8 Other gains or (losses)",
+    "9 IRA distributions (taxable amount)",
+    "10 Pensions and annuities (taxable amount)"
+   ]
+  },
+  "form-5329": {
+   "id": "form-5329",
+   "label": "Form 5329",
+   "title": "Additional Taxes on Qualified Plans (Including IRAs) and Other Tax-Favored Accounts",
+   "revision": "2025 Form 5329",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+5329(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5329.pdf",
+   "boxes": [
+    "41 Part VII",
+    "49 Part VIII",
+    "8 Part III"
+   ]
+  },
+  "form-5471": {
+   "id": "form-5471",
+   "label": "Form 5471",
+   "title": "Information Return of U.S. Persons With Respect To Certain Foreign Corporations",
+   "revision": "Form 5471 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+5471(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5471.pdf",
+   "boxes": [
+    "1a Name and address of foreign corporation",
+    "1a Gross receipts or sales",
+    "8a Foreign currency transaction gain or loss\u2014unrealized",
+    "21a Income tax expense (benefit)\u2014current",
+    "23a Foreign currency translation adjustments",
+    "23b Comprehensive",
+    "2a Trade notes and accounts receivable",
+    "9a Buildings and other depreciable assets"
+   ]
+  },
+  "form-5471-schedule-e": {
+   "id": "form-5471-schedule-e",
+   "label": "Schedule E (Form 5471)",
+   "title": "Income, War Profits, and Excess Profits Taxes Paid or Accrued",
+   "revision": "Schedule E (Form 5471) (Rev. December 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+E\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-e.pdf",
+   "boxes": []
+  },
+  "form-5471-schedule-g-1": {
+   "id": "form-5471-schedule-g-1",
+   "label": "Schedule G-1 (Form 5471)",
+   "title": "Cost Sharing Arrangement",
+   "revision": "Schedule G-1 (Form 5471) (Rev. December 2023)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+G\\-1\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-g-1.pdf",
+   "boxes": []
+  },
+  "form-5471-schedule-h": {
+   "id": "form-5471-schedule-h",
+   "label": "Schedule H (Form 5471)",
+   "title": "Current Earnings and Profits",
+   "revision": "Schedule H (Form 5471) (Rev. December 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+H\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-h.pdf",
+   "boxes": []
+  },
+  "form-5471-schedule-i-1": {
+   "id": "form-5471-schedule-i-1",
+   "label": "Schedule I-1 (Form 5471)",
+   "title": "Information for Global Intangible Low-Taxed Income",
+   "revision": "Schedule I-1 (Form 5471) (Rev. December 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+I\\-1\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-i-1.pdf",
+   "boxes": [
+    "4 Gross income less total exclusions (line 1 minus line 3) (see",
+    "9a Interest expense included on line 5",
+    "10a Interest income included in line 4"
+   ]
+  },
+  "form-5471-schedule-j": {
+   "id": "form-5471-schedule-j",
+   "label": "Schedule J (Form 5471)",
+   "title": "Accumulated Earnings & Profits (E&P) of Controlled Foreign Corporation",
+   "revision": "Schedule J (Form 5471) (Rev. December 2020)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+J\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-j.pdf",
+   "boxes": [
+    "1a Balance at beginning of year (as reported on prior",
+    "2a Reduction for taxes unsuspended under anti-splitter rules",
+    "3 Current year E&P (or deficit in E&P) (enter amount",
+    "6 Other adjustments (attach statement)",
+    "8 Amounts reclassified to section 959(c)(2) E&P from",
+    "9 Actual distributions",
+    "10 Amounts reclassified to section 959(c)(1) E&P from",
+    "11 Amounts included as earnings invested in U.S. property"
+   ]
+  },
+  "form-5471-schedule-m": {
+   "id": "form-5471-schedule-m",
+   "label": "Schedule M (Form 5471)",
+   "title": "Transactions Between Controlled Foreign Corporation and Shareholders or Other Related Persons",
+   "revision": "Schedule M (Form 5471) (Rev. December 2021)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+M\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-m.pdf",
+   "boxes": [
+    "1 Sales of stock in trade (inventory)",
+    "2 Sales of tangible property other than stock",
+    "3 Sales of property rights",
+    "4 Platform contribution transaction payments",
+    "5 Cost sharing transaction payments received",
+    "6 Compensation received for technical,",
+    "7 Commissions received",
+    "8 Rents, royalties, and license fees received"
+   ]
+  },
+  "form-5471-schedule-o": {
+   "id": "form-5471-schedule-o",
+   "label": "Schedule O (Form 5471)",
+   "title": "Organization or Reorganization of Foreign Corporation, and Acquisitions and Dispositions of its Stock",
+   "revision": "Form 5471 (Schedule O) (Rev. December 2012)",
+   "omb": [
+    "1545-0704"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+O\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-o.pdf",
+   "boxes": []
+  },
+  "form-5471-schedule-p": {
+   "id": "form-5471-schedule-p",
+   "label": "Schedule P (Form 5471)",
+   "title": "Previously Taxed Earnings and Profits of U.S. Shareholder of Certain Foreign Corporations",
+   "revision": "Schedule P (Form 5471) (Rev. December 2020)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+P\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-p.pdf",
+   "boxes": []
+  },
+  "form-5471-schedule-q": {
+   "id": "form-5471-schedule-q",
+   "label": "Schedule Q (Form 5471)",
+   "title": "CFC Income by CFC Income Groups",
+   "revision": "Schedule Q (Form 5471) (Rev. December 2024)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+Q\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-q.pdf",
+   "boxes": [
+    "1 Subpart F Income Groups",
+    "2 Recaptured Subpart F Income",
+    "3 Tested Income Group (Total)",
+    "4 Residual Income Group (Total)",
+    "5 Important: See Computer-Generated Schedule Q in instructions"
+   ]
+  },
+  "form-5471-schedule-r": {
+   "id": "form-5471-schedule-r",
+   "label": "Schedule R (Form 5471)",
+   "title": "Distributions From a Foreign Corporation",
+   "revision": "Schedule R (Form 5471) (December 2020)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+R\\s*\\(Form\\s+5471\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5471",
+   "source_file": "data/raw/kyotofin_blank/form-5471-schedule-r.pdf",
+   "boxes": []
+  },
+  "form-5498": {
+   "id": "form-5498",
+   "label": "Form 5498",
+   "title": "IRA Contribution Information",
+   "revision": "2026 Form 5498",
+   "omb": [
+    "1545-0747"
+   ],
+   "aliases": [
+    "\\bForm\\s+5498(?![\\w-])",
+    "(?<![\\w-])5498(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5498.pdf",
+   "boxes": [
+    "1 IRA contributions (other",
+    "3 Roth IRA conversion",
+    "4 Recharacterized",
+    "5 FMV of account",
+    "6 Life insurance cost included",
+    "8 SEP contributions",
+    "9 SIMPLE contributions",
+    "10 Roth IRA contributions"
+   ]
+  },
+  "form-5498-esa": {
+   "id": "form-5498-esa",
+   "label": "Form 5498-ESA",
+   "title": "Coverdell ESA Contribution Information",
+   "revision": "Form 5498-ESA (Rev. December 2026)",
+   "omb": [
+    "1545-1815"
+   ],
+   "aliases": [
+    "\\bForm\\s+5498-?ESA(?![\\w-])",
+    "(?<![\\w-])5498-?ESA(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5498-esa.pdf",
+   "boxes": [
+    "1 Coverdell ESA contributions OMB No. 1545-1815",
+    "2 Rollover contributions"
+   ]
+  },
+  "form-5498-qa": {
+   "id": "form-5498-qa",
+   "label": "Form 5498-QA",
+   "title": "ABLE Account Contribution Information",
+   "revision": "Form 5498-QA (Rev. December 2026)",
+   "omb": [
+    "1545-2262"
+   ],
+   "aliases": [
+    "\\bForm\\s+5498-?QA(?![\\w-])",
+    "(?<![\\w-])5498-?QA(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5498-qa.pdf",
+   "boxes": [
+    "1 ABLE contributions",
+    "2 ABLE to ABLE rollovers",
+    "3 Cumulative contributions",
+    "4 Fair market value",
+    "6 Basis of eligibility",
+    "8 Trump account to ABLE rollover"
+   ]
+  },
+  "form-5498-sa": {
+   "id": "form-5498-sa",
+   "label": "Form 5498-SA",
+   "title": "HSA, Archer MSA, or Medicare Advantage MSA Information",
+   "revision": "Form 5498-SA (Rev. December 2026)",
+   "omb": [
+    "1545-1518"
+   ],
+   "aliases": [
+    "\\bForm\\s+5498-?SA(?![\\w-])",
+    "(?<![\\w-])5498-?SA(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5498-sa.pdf",
+   "boxes": [
+    "1 Employee\u2019s or self-",
+    "5 Fair market value of HSA,",
+    "4 Rollover contributions"
+   ]
+  },
+  "form-56": {
+   "id": "form-56",
+   "label": "Form 56",
+   "title": "Notice Concerning Fiduciary Relationship",
+   "revision": "Form 56 (Rev. June 2026)",
+   "omb": [
+    "1545-0013"
+   ],
+   "aliases": [
+    "\\bForm\\s+56(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-56.pdf",
+   "boxes": [
+    "1 Authority for fiduciary relationship. Check applicable box:",
+    "3 Type of taxes (check all that apply): a",
+    "4 Federal tax form number (check all that apply): a"
+   ]
+  },
+  "form-5695": {
+   "id": "form-5695",
+   "label": "Form 5695",
+   "title": "Residential Energy Credits",
+   "revision": "2025 Form 5695",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+5695(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5695.pdf",
+   "boxes": [
+    "19 Exterior doors that meet the applicable Energy Star requirements",
+    "26 Home energy audits"
+   ]
+  },
+  "form-5713": {
+   "id": "form-5713",
+   "label": "Form 5713",
+   "title": "International Boycott Report",
+   "revision": "Form 5713 (Rev. December 2010)",
+   "omb": [
+    "1545-0216"
+   ],
+   "aliases": [
+    "\\bForm\\s+5713(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5713.pdf",
+   "boxes": [
+    "2 Partnerships and corporations:"
+   ]
+  },
+  "form-5713-schedule-a": {
+   "id": "form-5713-schedule-a",
+   "label": "Schedule A (Form 5713)",
+   "title": "International Boycott Factor (Section 999(c)(1))",
+   "revision": "Form 5713 (Schedule A) (Rev. December 2010)",
+   "omb": [
+    "1545-0216"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+5713\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5713",
+   "source_file": "data/raw/kyotofin_blank/form-5713-schedule-a.pdf",
+   "boxes": []
+  },
+  "form-5713-schedule-b": {
+   "id": "form-5713-schedule-b",
+   "label": "Schedule B (Form 5713)",
+   "title": "Specifically Attributable Taxes and Income (Section 999(c)(2))",
+   "revision": "Form 5713 (Schedule B) (Rev. September 2018)",
+   "omb": [
+    "1545-0216"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+B\\s*\\(Form\\s+5713\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5713",
+   "source_file": "data/raw/kyotofin_blank/form-5713-schedule-b.pdf",
+   "boxes": []
+  },
+  "form-5713-schedule-c": {
+   "id": "form-5713-schedule-c",
+   "label": "Schedule C (Form 5713)",
+   "title": "Tax Effect of the International Boycott Provisions",
+   "revision": "Form 5713 (Schedule C) (Rev. September 2018)",
+   "omb": [
+    "1545-0216"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+C\\s*\\(Form\\s+5713\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-5713",
+   "source_file": "data/raw/kyotofin_blank/form-5713-schedule-c.pdf",
+   "boxes": [
+    "1 Method used to compute loss of tax benefits (check one):",
+    "2 Reduction of foreign tax credit (section 908(a)):",
+    "3 Denial of deferral under subpart F (section 952(a)(3)):",
+    "4 Denial of IC-DISC benefits (section 995(b)(1)(F)(ii)):"
+   ]
+  },
+  "form-5884": {
+   "id": "form-5884",
+   "label": "Form 5884",
+   "title": "Work Opportunity Credit",
+   "revision": "Form 5884 (Rev. March 2021)",
+   "omb": [
+    "1545-0219"
+   ],
+   "aliases": [
+    "\\bForm\\s+5884(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-5884.pdf",
+   "boxes": []
+  },
+  "form-6198": {
+   "id": "form-6198",
+   "label": "Form 6198",
+   "title": "At-Risk Limitations",
+   "revision": "Form 6198 (Rev. November 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+6198(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6198.pdf",
+   "boxes": [
+    "15 Amount at risk (check box that applies):",
+    "16 Increases since (check box that applies):",
+    "18 Decreases since (check box that applies):",
+    "10b Part III"
+   ]
+  },
+  "form-6251": {
+   "id": "form-6251",
+   "label": "Form 6251",
+   "title": "Alternative Minimum Tax\u2014Individuals",
+   "revision": "2025 Form 6251",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+6251(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6251.pdf",
+   "boxes": [
+    "5 Exemption",
+    "8 Alternative minimum tax foreign tax credit (see instructions)",
+    "9 Tentative minimum tax. Subtract line 8 from line 7"
+   ]
+  },
+  "form-6252": {
+   "id": "form-6252",
+   "label": "Form 6252",
+   "title": "Installment Sale Income",
+   "revision": "2025 Form 6252",
+   "omb": [
+    "1545-0228"
+   ],
+   "aliases": [
+    "\\bForm\\s+6252(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6252.pdf",
+   "boxes": [
+    "2a Date acquired (mm/dd/yyyy)",
+    "26 Part III"
+   ]
+  },
+  "form-6478": {
+   "id": "form-6478",
+   "label": "Form 6478",
+   "title": "Biofuel Producer Credit",
+   "revision": "Form 6478 (Rev. January 2020)",
+   "omb": [
+    "1545-0231"
+   ],
+   "aliases": [
+    "\\bForm\\s+6478(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6478.pdf",
+   "boxes": []
+  },
+  "form-6765": {
+   "id": "form-6765",
+   "label": "Form 6765",
+   "title": "Credit for Increasing Research Activities",
+   "revision": "Form 6765 (Rev. December 2024)",
+   "omb": [
+    "1545-0619"
+   ],
+   "aliases": [
+    "\\bForm\\s+6765(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6765.pdf",
+   "boxes": [
+    "36 Section E\u2014Other Information. See instructions"
+   ]
+  },
+  "form-6781": {
+   "id": "form-6781",
+   "label": "Form 6781",
+   "title": "Gains and Losses From Section 1256 Contracts and Straddles",
+   "revision": "2025 Form 6781",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+6781(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-6781.pdf",
+   "boxes": [
+    "13b Part III"
+   ]
+  },
+  "form-7203": {
+   "id": "form-7203",
+   "label": "Form 7203",
+   "title": "S Corporation Shareholder Stock and Debt Basis Limitations",
+   "revision": "Form 7203 (Rev. December 2022)",
+   "omb": [
+    "1545-2302"
+   ],
+   "aliases": [
+    "\\bForm\\s+7203(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7203.pdf",
+   "boxes": [
+    "3a Ordinary business income (enter losses in Part III)",
+    "6 Distributions (excluding dividend distributions)",
+    "8a Nondeductible expenses"
+   ]
+  },
+  "form-7204": {
+   "id": "form-7204",
+   "label": "Form 7204",
+   "title": "Consent To Extend the Time To Assess Tax Related to Contested Foreign Income Taxes\u2014Provisional Foreign Tax Credit Agreement",
+   "revision": "Form 7204 (December 2022)",
+   "omb": [
+    "1545-2296"
+   ],
+   "aliases": [
+    "\\bForm\\s+7204(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7204.pdf",
+   "boxes": []
+  },
+  "form-7205": {
+   "id": "form-7205",
+   "label": "Form 7205",
+   "title": "Energy Efficient Commercial Buildings Deduction",
+   "revision": "Form 7205 (Rev. December 2023)",
+   "omb": [
+    "1545-2004"
+   ],
+   "aliases": [
+    "\\bForm\\s+7205(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7205.pdf",
+   "boxes": [
+    "3 Part III"
+   ]
+  },
+  "form-7206": {
+   "id": "form-7206",
+   "label": "Form 7206",
+   "title": "Self-Employed Health Insurance Deduction",
+   "revision": "2025 Form 7206",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+7206(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7206.pdf",
+   "boxes": []
+  },
+  "form-7207": {
+   "id": "form-7207",
+   "label": "Form 7207",
+   "title": "Advanced Manufacturing Production Credit",
+   "revision": "Form 7207 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7207(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7207.pdf",
+   "boxes": []
+  },
+  "form-7210": {
+   "id": "form-7210",
+   "label": "Form 7210",
+   "title": "Clean Hydrogen Production Credit",
+   "revision": "2025 Form 7210",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7210(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7210.pdf",
+   "boxes": [
+    "7 Part III"
+   ]
+  },
+  "form-7211": {
+   "id": "form-7211",
+   "label": "Form 7211",
+   "title": "Clean Electricity Production Credit",
+   "revision": "Form 7211 (December 2024)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7211(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7211.pdf",
+   "boxes": [
+    "8 Does the facility qualify for an energy community bonus credit?",
+    "9 Does the facility qualify for the domestic content bonus credit?",
+    "8a Domestic content bonus credit. If:"
+   ]
+  },
+  "form-7213": {
+   "id": "form-7213",
+   "label": "Form 7213",
+   "title": "Nuclear Power Production Credit",
+   "revision": "Form 7213 (Rev. December 2024)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7213(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7213.pdf",
+   "boxes": [
+    "1 Portion of the National Megawatt Capacity Limitation (NMCL) allocate",
+    "2 Facility nameplate capacity",
+    "3 Divide line 1 by line 2",
+    "4 Kilowatt hours of electricity produced and sold to unrelated persons",
+    "5 Tentative credit:",
+    "6 Annual limitation for credit:"
+   ]
+  },
+  "form-7217": {
+   "id": "form-7217",
+   "label": "Form 7217",
+   "title": "Partner's Report of Property Distributed by a Partnership",
+   "revision": "Form 7217 (December 2024)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7217(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7217.pdf",
+   "boxes": [
+    "5a Cash received in the distribution",
+    "10 Aggregate"
+   ]
+  },
+  "form-7218": {
+   "id": "form-7218",
+   "label": "Form 7218",
+   "title": "Clean Fuel Production Credit",
+   "revision": "Form 7218 (December 2024)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+7218(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-7218.pdf",
+   "boxes": []
+  },
+  "form-8082": {
+   "id": "form-8082",
+   "label": "Form 8082",
+   "title": "Notice of Inconsistent Treatment or Administrative Adjustment Request (AAR)",
+   "revision": "Form 8082 (Rev. October 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8082(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8082.pdf",
+   "boxes": [
+    "7 Your tax year",
+    "6 Tax year of pass-through entity"
+   ]
+  },
+  "form-8275": {
+   "id": "form-8275",
+   "label": "Form 8275",
+   "title": "Disclosure Statement",
+   "revision": "Form 8275 (Rev. October 2024)",
+   "omb": [
+    "1545-0889"
+   ],
+   "aliases": [
+    "\\bForm\\s+8275(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8275.pdf",
+   "boxes": [
+    "1 Name, address, and ZIP code of pass-through entity",
+    "2 Identifying number of pass-through entity",
+    "4 Internal Revenue Service Center where the pass-through entity filed",
+    "3 Tax year of pass-through entity",
+    "6 Part III"
+   ]
+  },
+  "form-8275-r": {
+   "id": "form-8275-r",
+   "label": "Form 8275-R",
+   "title": "Regulation Disclosure Statement",
+   "revision": "Form 8275-R (Rev. November 2024)",
+   "omb": [
+    "1545-0889"
+   ],
+   "aliases": [
+    "\\bForm\\s+8275-?R(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8275-r.pdf",
+   "boxes": [
+    "2 Identifying number of pass-through entity",
+    "4 Internal Revenue Service Center where the pass-through entity filed",
+    "3 Tax year of pass-through entity",
+    "6 Part III"
+   ]
+  },
+  "form-8283": {
+   "id": "form-8283",
+   "label": "Form 8283",
+   "title": "Noncash Charitable Contributions",
+   "revision": "Form 8283 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8283(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8283.pdf",
+   "boxes": []
+  },
+  "form-8288-a": {
+   "id": "form-8288-a",
+   "label": "Form 8288-A",
+   "title": "Statement of Withholding on Certain Dispositions by Foreign Persons",
+   "revision": "Form 8288-A (Rev. January 2023)",
+   "omb": [
+    "1545-0902"
+   ],
+   "aliases": [
+    "\\bForm\\s+8288-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8288-a.pdf",
+   "boxes": [
+    "1 Date of transfer",
+    "2 Gain recognized by",
+    "5 Withholding under",
+    "6 FOREIGN PERSON",
+    "8 Description of property transferred",
+    "4 Federal income tax"
+   ]
+  },
+  "form-8332": {
+   "id": "form-8332",
+   "label": "Form 8332",
+   "title": "Release/Revocation of Release of Claim to Exemption for Child by Custodial Parent",
+   "revision": "Form 8332 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8332(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8332.pdf",
+   "boxes": []
+  },
+  "form-8379": {
+   "id": "form-8379",
+   "label": "Form 8379",
+   "title": "Injured Spouse Allocation",
+   "revision": "Form 8379 (Rev. November 2023)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8379(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8379.pdf",
+   "boxes": [
+    "2 Did you (or will you) file a joint return?",
+    "4 Are you legally obligated to pay this past-due amount?",
+    "9 Did (or will) you claim a refundable tax credit? See instructions",
+    "14 Adjustments to income",
+    "15 Standard deduction or itemized deductions",
+    "16 Nonrefundable credits",
+    "17 Refundable credits (do not include any earned income credit)",
+    "18 Other taxes"
+   ]
+  },
+  "form-8396": {
+   "id": "form-8396",
+   "label": "Form 8396",
+   "title": "Mortgage Interest Credit",
+   "revision": "2025 Form 8396",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8396(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8396.pdf",
+   "boxes": []
+  },
+  "form-8582": {
+   "id": "form-8582",
+   "label": "Form 8582",
+   "title": "Passive Activity Loss Limitations",
+   "revision": "2025 Form 8582",
+   "omb": [
+    "1545-1008"
+   ],
+   "aliases": [
+    "\\bForm\\s+8582(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8582.pdf",
+   "boxes": [
+    "1d All Other Passive Activities",
+    "2a Activities with net income (enter the amount from Part V, column (a",
+    "1a Net loss plus prior year unallowed",
+    "9 Part III"
+   ]
+  },
+  "form-8582-cr": {
+   "id": "form-8582-cr",
+   "label": "Form 8582-CR",
+   "title": "Passive Activity Credit Limitations",
+   "revision": "Form 8582-CR (Rev. December 2024)",
+   "omb": [
+    "1545-1034"
+   ],
+   "aliases": [
+    "\\bForm\\s+8582-?CR(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8582-cr.pdf",
+   "boxes": [
+    "4a Credits from Worksheet 4, column (a)"
+   ]
+  },
+  "form-8586": {
+   "id": "form-8586",
+   "label": "Form 8586",
+   "title": "Low-Income Housing Credit",
+   "revision": "Form 8586 (Rev. December 2023)",
+   "omb": [
+    "1545-0984"
+   ],
+   "aliases": [
+    "\\bForm\\s+8586(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8586.pdf",
+   "boxes": [
+    "1 Number of Forms 8609-A attached",
+    "7 Future Developments"
+   ]
+  },
+  "form-8594": {
+   "id": "form-8594",
+   "label": "Form 8594",
+   "title": "Asset Acquisition Statement Under Section 1060",
+   "revision": "Form 8594 (Rev. November 2021)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8594(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8594.pdf",
+   "boxes": []
+  },
+  "form-8606": {
+   "id": "form-8606",
+   "label": "Form 8606",
+   "title": "Nondeductible IRAs",
+   "revision": "2025 Form 8606",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8606(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8606.pdf",
+   "boxes": [
+    "25c Sign Here Only",
+    "18 Part III"
+   ]
+  },
+  "form-8609-a": {
+   "id": "form-8609-a",
+   "label": "Form 8609-A",
+   "title": "Annual Statement for Low-Income Housing Credit",
+   "revision": "Form 8609-A (Rev. December 2008)",
+   "omb": [
+    "1545-0988"
+   ],
+   "aliases": [
+    "\\bForm\\s+8609-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8609-a.pdf",
+   "boxes": [
+    "1 Eligible basis of building"
+   ]
+  },
+  "form-8611": {
+   "id": "form-8611",
+   "label": "Form 8611",
+   "title": "Recapture of Low-Income Housing Credit",
+   "revision": "Form 8611 (Rev. December 2021)",
+   "omb": [
+    "1545-1035"
+   ],
+   "aliases": [
+    "\\bForm\\s+8611(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8611.pdf",
+   "boxes": [
+    "3 Credits subject to recapture. Subtract line 2 from line 1",
+    "4 Credit recapture percentage (see instructions)",
+    "15 Only Section 42(j)(5) partnerships need to complete lines 16 and 17"
+   ]
+  },
+  "form-8615": {
+   "id": "form-8615",
+   "label": "Form 8615",
+   "title": "Tax for Certain Children Who Have Unearned Income",
+   "revision": "2025 Form 8615",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8615(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8615.pdf",
+   "boxes": [
+    "13 Part III"
+   ]
+  },
+  "form-8621": {
+   "id": "form-8621",
+   "label": "Form 8621",
+   "title": "Information Return by a Shareholder of a Passive Foreign Investment Company or Qualified Electing Fund",
+   "revision": "Form 8621 (Rev. December 2025)",
+   "omb": [
+    "1545-1002"
+   ],
+   "aliases": [
+    "\\bForm\\s+8621(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8621.pdf",
+   "boxes": [
+    "1 Description of each class of shares held by the shareholder:",
+    "2 Date shares acquired during the tax year, if applicable:",
+    "3 Number of shares held at the end of the tax year:"
+   ]
+  },
+  "form-8689": {
+   "id": "form-8689",
+   "label": "Form 8689",
+   "title": "Allocation of Individual Income Tax to the U.S. Virgin Islands",
+   "revision": "2025 Form 8689",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8689(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8689.pdf",
+   "boxes": [
+    "30 Part III"
+   ]
+  },
+  "form-8697": {
+   "id": "form-8697",
+   "label": "Form 8697",
+   "title": "Interest Computation Under the Look-Back Method for Completed Long-Term Contracts",
+   "revision": "Form 8697 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8697(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8697.pdf",
+   "boxes": [
+    "1 Taxable income or loss for the prior years shown on tax",
+    "2 Adjustment to income to reflect the difference between:",
+    "3 Adjusted taxable income for look-back purposes",
+    "7 Interest due on increase, if any, shown on line 6 (see",
+    "4 Income tax liability on line 3 amount using tax rates in",
+    "5 Income tax liability shown on return (or as previously",
+    "6 Increase or decrease in tax for the prior years on which",
+    "8 Interest to be refunded on decrease, if any, shown on"
+   ]
+  },
+  "form-8801": {
+   "id": "form-8801",
+   "label": "Form 8801",
+   "title": "Credit for Prior Year Minimum Tax\u2014Individuals, Estates, and Trusts",
+   "revision": "2025 Form 8801",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8801(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8801.pdf",
+   "boxes": []
+  },
+  "form-8805": {
+   "id": "form-8805",
+   "label": "Form 8805",
+   "title": "Foreign Partner's Information Statement of Section 1446 Withholding Tax",
+   "revision": "Form 8805 (Rev. November 2019)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8805(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8805.pdf",
+   "boxes": [
+    "1a Foreign partner\u2019s name"
+   ]
+  },
+  "form-8814": {
+   "id": "form-8814",
+   "label": "Form 8814",
+   "title": "Parents' Election To Report Child's Interest and Dividends",
+   "revision": "2025 Form 8814",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8814(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8814.pdf",
+   "boxes": [
+    "5 Base amount",
+    "13 Amount not taxed",
+    "15 Tax. Is the amount on line 14 less than $1,350?"
+   ]
+  },
+  "form-8815": {
+   "id": "form-8815",
+   "label": "Form 8815",
+   "title": "Exclusion of Interest From Series EE and I U.S. Savings Bonds Issued After 1989 (For Filers With Qualified Higher Education Expenses)",
+   "revision": "2025 Form 8815",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8815(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8815.pdf",
+   "boxes": []
+  },
+  "form-8820": {
+   "id": "form-8820",
+   "label": "Form 8820",
+   "title": "Orphan Drug Credit",
+   "revision": "Form 8820 (Rev. September 2018)",
+   "omb": [
+    "1545-1505"
+   ],
+   "aliases": [
+    "\\bForm\\s+8820(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8820.pdf",
+   "boxes": []
+  },
+  "form-8824": {
+   "id": "form-8824",
+   "label": "Form 8824",
+   "title": "Like-Kind Exchanges (and section 1043 conflict-of-interest sales)",
+   "revision": "2025 Form 8824",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8824(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8824.pdf",
+   "boxes": [
+    "19 Realized gain or (loss). Subtract line 18 from line 17"
+   ]
+  },
+  "form-8825": {
+   "id": "form-8825",
+   "label": "Form 8825",
+   "title": "Rental Real Estate Income and Expenses of a Partnership or an S Corporation",
+   "revision": "Form 8825 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8825(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8825.pdf",
+   "boxes": [
+    "4 Auto and travel",
+    "10 Real estate taxes",
+    "13 Wages and salaries",
+    "14 Depreciation (see instructions)",
+    "17 Other deductions (attach Schedule A (Form 8825))",
+    "19 Income or (loss) from each rental real estate",
+    "19 Allowable Codes for Type of Property for Line 1, Column (b)",
+    "2a Gross rents"
+   ]
+  },
+  "form-8826": {
+   "id": "form-8826",
+   "label": "Form 8826",
+   "title": "Disabled Access Credit",
+   "revision": "Form 8826 (Rev. September 2017)",
+   "omb": [
+    "1545-1205"
+   ],
+   "aliases": [
+    "\\bForm\\s+8826(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8826.pdf",
+   "boxes": []
+  },
+  "form-8828": {
+   "id": "form-8828",
+   "label": "Form 8828",
+   "title": "Recapture of Federal Mortgage Subsidy",
+   "revision": "Form 8828 (Rev. November 2024)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8828(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8828.pdf",
+   "boxes": []
+  },
+  "form-8829": {
+   "id": "form-8829",
+   "label": "Form 8829",
+   "title": "Expenses for Business Use of Your Home",
+   "revision": "2025 Form 8829",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8829(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8829.pdf",
+   "boxes": [
+    "36 Part III"
+   ]
+  },
+  "form-8833": {
+   "id": "form-8833",
+   "label": "Form 8833",
+   "title": "Treaty-Based Return Position Disclosure Under Section 6114 or 7701(b)",
+   "revision": "Form 8833 (Rev. December 2022)",
+   "omb": [
+    "1545-1354"
+   ],
+   "aliases": [
+    "\\bForm\\s+8833(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8833.pdf",
+   "boxes": [
+    "3 Name, identifying number (if available to the taxpayer), and",
+    "2 List the Internal Revenue Code provision(s) overruled or"
+   ]
+  },
+  "form-8834": {
+   "id": "form-8834",
+   "label": "Form 8834",
+   "title": "Qualified Electric Vehicle Credit",
+   "revision": "Form 8834 (Rev. October 2024)",
+   "omb": [
+    "1545-1374"
+   ],
+   "aliases": [
+    "\\bForm\\s+8834(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8834.pdf",
+   "boxes": [
+    "2 Regular tax before credits:"
+   ]
+  },
+  "form-8835": {
+   "id": "form-8835",
+   "label": "Form 8835",
+   "title": "Renewable Electricity Production Credit",
+   "revision": "2025 Form 8835",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8835(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8835.pdf",
+   "boxes": [
+    "3a Address of the facility (if applicable):",
+    "3b Coordinates",
+    "10 Domestic content bonus credit. See instructions",
+    "11 Energy community bonus credit. See instructions",
+    "4 Credit reduction for tax-exempt bonds"
+   ]
+  },
+  "form-8838": {
+   "id": "form-8838",
+   "label": "Form 8838",
+   "title": "Consent To Extend the Time To Assess Tax Under Section 367--Gain Recognition Agreement",
+   "revision": "Form 8838 (Rev. December 2012)",
+   "omb": [
+    "1545-1395"
+   ],
+   "aliases": [
+    "\\bForm\\s+8838(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8838.pdf",
+   "boxes": [
+    "5 Complete the following information (see instructions):"
+   ]
+  },
+  "form-8838-p": {
+   "id": "form-8838-p",
+   "label": "Form 8838-P",
+   "title": "Consent To Extend the Time To Assess Tax Pursuant to the Gain Deferral Method (Section 721(c))",
+   "revision": "Form 8838-P (Rev. October 2021)",
+   "omb": [
+    "1545-1668"
+   ],
+   "aliases": [
+    "\\bForm\\s+8838-?P(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8838-p.pdf",
+   "boxes": [
+    "5 Complete the following information (see instructions)"
+   ]
+  },
+  "form-8839": {
+   "id": "form-8839",
+   "label": "Form 8839",
+   "title": "Qualified Adoption Expenses",
+   "revision": "2025 Form 8839",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8839(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8839.pdf",
+   "boxes": [
+    "2 Maximum adoption credit per child. Enter $17,280",
+    "3 Did you file Form 8839 for a prior year for the same",
+    "5 Qualified adoption expenses. See instructions",
+    "8 Is line 7 more than $259,190?"
+   ]
+  },
+  "form-8840": {
+   "id": "form-8840",
+   "label": "Form 8840",
+   "title": "Closer Connection Exception Statement for Aliens",
+   "revision": "2025 Form 8840",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8840(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8840.pdf",
+   "boxes": [
+    "22a Where was your driver\u2019s license issued?",
+    "23 Where were you registered to vote?",
+    "25 Have you ever completed:"
+   ]
+  },
+  "form-8843": {
+   "id": "form-8843",
+   "label": "Form 8843",
+   "title": "Statement for Exempt Individuals and Individuals With a Medical Condition",
+   "revision": "2025 Form 8843",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8843(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8843.pdf",
+   "boxes": [
+    "2 Of what country or countries were you a citizen during the tax year?",
+    "3a What country or countries issued you a passport?"
+   ]
+  },
+  "form-8844": {
+   "id": "form-8844",
+   "label": "Form 8844",
+   "title": "Empowerment Zone Employment Credit",
+   "revision": "Form 8844 (Rev. March 2020)",
+   "omb": [
+    "1545-1444"
+   ],
+   "aliases": [
+    "\\bForm\\s+8844(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8844.pdf",
+   "boxes": []
+  },
+  "form-8845": {
+   "id": "form-8845",
+   "label": "Form 8845",
+   "title": "Indian Employment Credit",
+   "revision": "Form 8845 (Rev. January 2022)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8845(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8845.pdf",
+   "boxes": []
+  },
+  "form-8846": {
+   "id": "form-8846",
+   "label": "Form 8846",
+   "title": "Credit for Employer Social Security and Medicare Taxes Paid on Certain Employee Tips",
+   "revision": "2025 Form 8846",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8846(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8846.pdf",
+   "boxes": []
+  },
+  "form-8853": {
+   "id": "form-8853",
+   "label": "Form 8853",
+   "title": "Archer MSAs and Long-Term Care Insurance Contracts",
+   "revision": "2025 Form 8853",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8853(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8853.pdf",
+   "boxes": [
+    "14a Name of insured"
+   ]
+  },
+  "form-8854": {
+   "id": "form-8854",
+   "label": "Form 8854",
+   "title": "Initial and Annual Expatriation Statement",
+   "revision": "2025 Form 8854",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8854(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8854.pdf",
+   "boxes": []
+  },
+  "form-8858": {
+   "id": "form-8858",
+   "label": "Form 8858",
+   "title": "Information Return of U.S. Persons With Respect To Foreign Disregarded Entities (FDEs) and Foreign Branches (FBs)",
+   "revision": "Form 8858 (Rev. December 2024)",
+   "omb": [
+    "1545-1910"
+   ],
+   "aliases": [
+    "\\bForm\\s+8858(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8858.pdf",
+   "boxes": [
+    "1a Name and address of FDE or FB"
+   ]
+  },
+  "form-8858-schedule-m": {
+   "id": "form-8858-schedule-m",
+   "label": "Schedule M (Form 8858)",
+   "title": "Transactions Between Foreign Disregarded Entity (FDE) or Foreign Branch (FB) and the Filer or Other Related Entities",
+   "revision": "Schedule M (Form 8858) (Rev. September 2021)",
+   "omb": [
+    "1545-1910"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+M\\s*\\(Form\\s+8858\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8858",
+   "source_file": "data/raw/kyotofin_blank/form-8858-schedule-m.pdf",
+   "boxes": []
+  },
+  "form-8859": {
+   "id": "form-8859",
+   "label": "Form 8859",
+   "title": "Carryforward of the District of Columbia First-Time Homebuyer Credit",
+   "revision": "2025 Form 8859",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8859(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8859.pdf",
+   "boxes": [
+    "4 General Instructions"
+   ]
+  },
+  "form-8862": {
+   "id": "form-8862",
+   "label": "Form 8862",
+   "title": "Information To Claim Certain Credits After Disallowance",
+   "revision": "Form 8862 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8862(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8862.pdf",
+   "boxes": [
+    "18a Student 1"
+   ]
+  },
+  "form-8863": {
+   "id": "form-8863",
+   "label": "Form 8863",
+   "title": "Education Credits (American Opportunity and Lifetime Learning Credits)",
+   "revision": "2025 Form 8863",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8863(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8863.pdf",
+   "boxes": []
+  },
+  "form-8864": {
+   "id": "form-8864",
+   "label": "Form 8864",
+   "title": "Biodiesel, Renewable Diesel, or Sustainable Aviation Fuels Credit",
+   "revision": "Form 8864 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8864(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8864.pdf",
+   "boxes": []
+  },
+  "form-8865": {
+   "id": "form-8865",
+   "label": "Form 8865",
+   "title": "Return of U.S. Persons With Respect to Certain Foreign Partnerships",
+   "revision": "2025 Form 8865",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8865(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8865.pdf",
+   "boxes": [
+    "3 Country under whose laws organized",
+    "5 Principal place of",
+    "6 Principal business",
+    "8a Functional currency",
+    "8b Exchange rate",
+    "3 Name and address of foreign partnership\u2019s agent in country of",
+    "3a Other gross rental income (loss)",
+    "9a Net long-term capital gain (loss) (attach Schedule D (Form 1065))"
+   ]
+  },
+  "form-8865-schedule-g": {
+   "id": "form-8865-schedule-g",
+   "label": "Schedule G (Form 8865)",
+   "title": "Statement of Application of the Gain Deferral Method Under Section 721(c)",
+   "revision": "Schedule G (Form 8865) (Rev. December 2021)",
+   "omb": [
+    "1545-1668"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+G\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-g.pdf",
+   "boxes": []
+  },
+  "form-8865-schedule-h": {
+   "id": "form-8865-schedule-h",
+   "label": "Schedule H (Form 8865)",
+   "title": "Acceleration Events and Exceptions Reporting Relating to Gain Deferral Method Under Section 721(c)",
+   "revision": "Schedule H (Form 8865) (November 2018)",
+   "omb": [
+    "1545-1668"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+H\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-h.pdf",
+   "boxes": []
+  },
+  "form-8865-schedule-k-1": {
+   "id": "form-8865-schedule-k-1",
+   "label": "Schedule K-1 (Form 8865)",
+   "title": "Partner's Share of Income, Deductions, Credits, etc.",
+   "revision": "2025 Schedule K-1 (Form 8865)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-1\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-k-1.pdf",
+   "boxes": [
+    "4a Guaranteed payments for services",
+    "4b Guaranteed payments for capital",
+    "17 Alternative minimum tax",
+    "6c Dividend equivalents",
+    "1 Ordinary business income (loss)",
+    "2 Net rental real estate income (loss)",
+    "3 Other net rental income (loss)",
+    "18 Tax-exempt income and"
+   ]
+  },
+  "form-8865-schedule-k-2": {
+   "id": "form-8865-schedule-k-2",
+   "label": "Schedule K-2 (Form 8865)",
+   "title": "Partners' Distributive Share Items\u2014International",
+   "revision": "2025 Schedule K-2 (Form 8865)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-2\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-k-2.pdf",
+   "boxes": [
+    "15 Gross receipts by SIC code",
+    "1 Partnership total (sum for all CFCs)",
+    "25 Expenses allocable to sales income",
+    "26 Expenses allocable to gross income",
+    "27 Net short-term capital loss",
+    "28 Net long-term capital loss",
+    "29 Collectibles loss",
+    "30 Net section 1231 loss"
+   ]
+  },
+  "form-8865-schedule-k-3": {
+   "id": "form-8865-schedule-k-3",
+   "label": "Schedule K-3 (Form 8865)",
+   "title": "Partner\u2019s Share of Income, Deductions, Credits, etc.\u2014International",
+   "revision": "2025 Schedule K-3 (Form 8865)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+K\\-3\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-k-3.pdf",
+   "boxes": [
+    "1 Does Part I apply? If \u201cYes,\u201d complete and attach Part I",
+    "2 Does Part II apply? If \u201cYes,\u201d complete and attach Part II",
+    "3 Does Part III apply? If \u201cYes,\u201d complete and attach Part III",
+    "4 Does Part IV apply? If \u201cYes,\u201d complete and attach Part IV",
+    "5 Does Part V apply? If \u201cYes,\u201d complete and attach Part V",
+    "6 Does Part VI apply? If \u201cYes,\u201d complete and attach Part VI",
+    "7 Does Part VII apply? If \u201cYes,\u201d complete and attach Part VII",
+    "8 Does Part VIII apply? If \u201cYes,\u201d complete and attach Part VIII"
+   ]
+  },
+  "form-8865-schedule-o": {
+   "id": "form-8865-schedule-o",
+   "label": "Schedule O (Form 8865)",
+   "title": "Transfer of Property to a Foreign Partnership (under section 6038B)",
+   "revision": "Schedule O (Form 8865) (Rev. October 2021)",
+   "omb": [
+    "1545-1668"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+O\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-o.pdf",
+   "boxes": []
+  },
+  "form-8865-schedule-p": {
+   "id": "form-8865-schedule-p",
+   "label": "Schedule P (Form 8865)",
+   "title": "Acquisitions, Dispositions, and Changes of Interests in a Foreign Partnership (under section 6046A)",
+   "revision": "Schedule P (Form 8865) (Rev. December 2019)",
+   "omb": [
+    "1545-1668"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+P\\s*\\(Form\\s+8865\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8865",
+   "source_file": "data/raw/kyotofin_blank/form-8865-schedule-p.pdf",
+   "boxes": []
+  },
+  "form-8866": {
+   "id": "form-8866",
+   "label": "Form 8866",
+   "title": "Interest Computation Under the Look-Back Method for Property Depreciated Under the Income Forecast Method",
+   "revision": "Form 8866 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8866(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8866.pdf",
+   "boxes": [
+    "1 Taxable income (or loss) for the prior years shown on tax return (or",
+    "2 Adjustment to taxable income for the difference between: (a) the",
+    "3 Adjusted taxable income for look-back purposes. Combine",
+    "7 Interest due on increase, if any, shown on line 6 (see instructions)",
+    "4 Income tax liability on line 3 amount using tax rates in",
+    "5 Income tax liability shown on return (or as previously",
+    "6 Increase (or decrease) in tax for the prior years on which",
+    "8 Interest to be refunded on decrease, if any, shown on"
+   ]
+  },
+  "form-8867": {
+   "id": "form-8867",
+   "label": "Form 8867",
+   "title": "Paid Preparer's Due Diligence Checklist",
+   "revision": "Form 8867 (Rev. November 2024)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8867(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8867.pdf",
+   "boxes": []
+  },
+  "form-8873": {
+   "id": "form-8873",
+   "label": "Form 8873",
+   "title": "Extraterritorial Income Exclusion",
+   "revision": "Form 8873 (Rev. December 2010)",
+   "omb": [
+    "1545-1722"
+   ],
+   "aliases": [
+    "\\bForm\\s+8873(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8873.pdf",
+   "boxes": [
+    "30 Section B \u2014 15% of Foreign Trade Income Method",
+    "33 Section C \u2014 1.2% of Foreign Trading Gross Receipts Method"
+   ]
+  },
+  "form-8874": {
+   "id": "form-8874",
+   "label": "Form 8874",
+   "title": "New Markets Credit",
+   "revision": "Form 8874 (Rev. November 2021)",
+   "omb": [
+    "1545-1804"
+   ],
+   "aliases": [
+    "\\bForm\\s+8874(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8874.pdf",
+   "boxes": []
+  },
+  "form-8880": {
+   "id": "form-8880",
+   "label": "Form 8880",
+   "title": "Credit for Qualified Retirement Savings Contributions",
+   "revision": "2025 Form 8880",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8880(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8880.pdf",
+   "boxes": []
+  },
+  "form-8881": {
+   "id": "form-8881",
+   "label": "Form 8881",
+   "title": "Credits for Small Employer Pension Plan Startup Costs, Contributions, Auto-Enrollment, and Military Spouse Participation",
+   "revision": "Form 8881 (Rev. December 2025)",
+   "omb": [
+    "1545-1810"
+   ],
+   "aliases": [
+    "\\bForm\\s+8881(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8881.pdf",
+   "boxes": [
+    "11 Part III"
+   ]
+  },
+  "form-8882": {
+   "id": "form-8882",
+   "label": "Form 8882",
+   "title": "Credit for Employer-Provided Childcare Facilities and Services",
+   "revision": "Form 8882 (Rev. December 2017)",
+   "omb": [
+    "1545-1809"
+   ],
+   "aliases": [
+    "\\bForm\\s+8882(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8882.pdf",
+   "boxes": [
+    "1 Qualified childcare facility expenditures paid or incurred",
+    "3 Qualified childcare resource and referral expenditures paid or incur",
+    "9 General Instructions"
+   ]
+  },
+  "form-8883": {
+   "id": "form-8883",
+   "label": "Form 8883",
+   "title": "Asset Allocation Statement Under Section 338",
+   "revision": "Form 8883 (Rev. October 2017)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8883(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8883.pdf",
+   "boxes": [
+    "1a Name as shown on return",
+    "1b Identifying number as shown on return",
+    "1d Was a valid and timely Form 8023 filed?",
+    "2a Name of other party to the transaction",
+    "2b Other party\u2019s identifying number",
+    "3a Name and address of target corporation",
+    "3b Employer identification number",
+    "3c State or country of incorporation"
+   ]
+  },
+  "form-8886": {
+   "id": "form-8886",
+   "label": "Form 8886",
+   "title": "Reportable Transaction Disclosure Statement",
+   "revision": "Form 8886 (Rev. December 2019)",
+   "omb": [
+    "1545-1800"
+   ],
+   "aliases": [
+    "\\bForm\\s+8886(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8886.pdf",
+   "boxes": []
+  },
+  "form-8888": {
+   "id": "form-8888",
+   "label": "Form 8888",
+   "title": "Allocation of Refund",
+   "revision": "Form 8888 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8888(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8888.pdf",
+   "boxes": [
+    "20 Department of the Treasury",
+    "1a Amount to be deposited in first account (see instructions)",
+    "2a Amount to be deposited in second account",
+    "3a Amount to be deposited in third account"
+   ]
+  },
+  "form-8889": {
+   "id": "form-8889",
+   "label": "Form 8889",
+   "title": "Health Savings Accounts (HSAs)",
+   "revision": "2025 Form 8889",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8889(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8889.pdf",
+   "boxes": [
+    "17b Part III"
+   ]
+  },
+  "form-8896": {
+   "id": "form-8896",
+   "label": "Form 8896",
+   "title": "Low Sulfur Diesel Fuel Production Credit",
+   "revision": "Form 8896 (Rev. December 2019)",
+   "omb": [
+    "1545-1914"
+   ],
+   "aliases": [
+    "\\bForm\\s+8896(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8896.pdf",
+   "boxes": [
+    "10 General Instructions"
+   ]
+  },
+  "form-8900": {
+   "id": "form-8900",
+   "label": "Form 8900",
+   "title": "Qualified Railroad Track Maintenance Credit",
+   "revision": "Form 8900 (Rev. December 2023)",
+   "omb": [
+    "1545-1983"
+   ],
+   "aliases": [
+    "\\bForm\\s+8900(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8900.pdf",
+   "boxes": []
+  },
+  "form-8906": {
+   "id": "form-8906",
+   "label": "Form 8906",
+   "title": "Distilled Spirits Credit",
+   "revision": "2025 Form 8906",
+   "omb": [
+    "1545-1982"
+   ],
+   "aliases": [
+    "\\bForm\\s+8906(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8906.pdf",
+   "boxes": [
+    "5 General Instructions"
+   ]
+  },
+  "form-8908": {
+   "id": "form-8908",
+   "label": "Form 8908",
+   "title": "Energy Efficient Home Credit",
+   "revision": "Form 8908 (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8908(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8908.pdf",
+   "boxes": [
+    "8 Part II. Certifier Information"
+   ]
+  },
+  "form-8911": {
+   "id": "form-8911",
+   "label": "Form 8911",
+   "title": "Alternative Fuel Vehicle Refueling Property Credit",
+   "revision": "Form 8911 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8911(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8911.pdf",
+   "boxes": [
+    "8 Tentative minimum tax (see instructions):",
+    "5 Regular tax before credits:"
+   ]
+  },
+  "form-8911-schedule-a": {
+   "id": "form-8911-schedule-a",
+   "label": "Schedule A (Form 8911)",
+   "title": "Alternative Fuel Vehicle Refueling Property",
+   "revision": "Schedule A (Form 8911) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8911\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8911",
+   "source_file": "data/raw/kyotofin_blank/form-8911-schedule-a.pdf",
+   "boxes": [
+    "2a Description of refueling property:",
+    "3 Location of refueling property",
+    "4 Date construction began (MM/DD/YYYY):",
+    "5 Date placed in service (MM/DD/YYYY):",
+    "6 Eligible census tract determination",
+    "16 Part III"
+   ]
+  },
+  "form-8912": {
+   "id": "form-8912",
+   "label": "Form 8912",
+   "title": "Credit to Holders of Tax Credit Bonds",
+   "revision": "Form 8912 (Rev. December 2024)",
+   "omb": [
+    "1545-2025"
+   ],
+   "aliases": [
+    "\\bForm\\s+8912(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8912.pdf",
+   "boxes": [
+    "10a Foreign tax credit"
+   ]
+  },
+  "form-8915-f": {
+   "id": "form-8915-f",
+   "label": "Form 8915-F",
+   "title": "Qualified Disaster Retirement Plan Distributions and Repayments",
+   "revision": "Form 8915-F (Rev. December 2025)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8915-?F(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8915-f.pdf",
+   "boxes": [
+    "16 Did you enter an amount on line 3, column (b), or line 4, column (b",
+    "15 Part III"
+   ]
+  },
+  "form-8917": {
+   "id": "form-8917",
+   "label": "Form 8917",
+   "title": "Tuition and Fees Deduction",
+   "revision": "Form 8917 (Rev. January 2020)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8917(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8917.pdf",
+   "boxes": []
+  },
+  "form-8919": {
+   "id": "form-8919",
+   "label": "Form 8919",
+   "title": "Uncollected Social Security and Medicare Tax on Wages",
+   "revision": "2025 Form 8919",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8919(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8919.pdf",
+   "boxes": []
+  },
+  "form-8925": {
+   "id": "form-8925",
+   "label": "Form 8925",
+   "title": "Report of Employer-Owned Life Insurance Contracts",
+   "revision": "Form 8925 (Rev. September 2017)",
+   "omb": [
+    "1545-2089"
+   ],
+   "aliases": [
+    "\\bForm\\s+8925(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8925.pdf",
+   "boxes": [
+    "4a Does the policyholder have a valid consent for each employee includ",
+    "4b Section references are to the Internal"
+   ]
+  },
+  "form-8932": {
+   "id": "form-8932",
+   "label": "Form 8932",
+   "title": "Credit for Employer Differential Wage Payments",
+   "revision": "Form 8932 (Rev. December 2021)",
+   "omb": [
+    "1545-2126"
+   ],
+   "aliases": [
+    "\\bForm\\s+8932(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8932.pdf",
+   "boxes": [
+    "6 General Instructions"
+   ]
+  },
+  "form-8933": {
+   "id": "form-8933",
+   "label": "Form 8933",
+   "title": "Carbon Oxide Sequestration Credit",
+   "revision": "Form 8933 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8933(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8933.pdf",
+   "boxes": [
+    "1 Qualified carbon oxide captured using carbon capture equipment or DA",
+    "4 Credit reduction for tax-exempt bonds",
+    "17 Reserved for future use"
+   ]
+  },
+  "form-8933-schedule-a": {
+   "id": "form-8933-schedule-a",
+   "label": "Schedule A (Form 8933)",
+   "title": "Disposal or Enhanced Oil Recovery Owner Certification",
+   "revision": "Schedule A (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-a.pdf",
+   "boxes": [
+    "2 Employer identification number (EIN)"
+   ]
+  },
+  "form-8933-schedule-b": {
+   "id": "form-8933-schedule-b",
+   "label": "Schedule B (Form 8933)",
+   "title": "Disposal Operator Certification",
+   "revision": "Schedule B (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+B\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-b.pdf",
+   "boxes": [
+    "3 Name and EIN of the operator of the site",
+    "5b Geological disposal site\u2019s EPA e-GGRT ID number(s),",
+    "6 Date (MM/YYYY) on which the injection"
+   ]
+  },
+  "form-8933-schedule-c": {
+   "id": "form-8933-schedule-c",
+   "label": "Schedule C (Form 8933)",
+   "title": "Enhanced Oil Recovery Operator Certification",
+   "revision": "Schedule C (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+C\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-c.pdf",
+   "boxes": [
+    "5b EPA e-GGRT ID number(s), if available",
+    "6 Date (MM/YYYY) on which the injection"
+   ]
+  },
+  "form-8933-schedule-d": {
+   "id": "form-8933-schedule-d",
+   "label": "Schedule D (Form 8933)",
+   "title": "Recapture Certification",
+   "revision": "Schedule D (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+D\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-d.pdf",
+   "boxes": [
+    "3 Name and location (county and state)",
+    "4a EOR project operator\u2019s name",
+    "6a IRS-issued registration number(s) for the geological",
+    "6b EPA e-GGRT ID number(s), if available",
+    "7 Date (MM/YYYY) on which the injection"
+   ]
+  },
+  "form-8933-schedule-e": {
+   "id": "form-8933-schedule-e",
+   "label": "Schedule E (Form 8933)",
+   "title": "Election Certification",
+   "revision": "Schedule E (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+E\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-e.pdf",
+   "boxes": [
+    "2 Taxpayer identification number (TIN)",
+    "5 Placed-in-service date of",
+    "7b EPA e-GGRT ID number(s), if available, of each facility where",
+    "13 Location of disposal site if box 12a or 12b was checked",
+    "14b EPA e-GGRT ID number(s), if available, of each disposal"
+   ]
+  },
+  "form-8933-schedule-f": {
+   "id": "form-8933-schedule-f",
+   "label": "Schedule F (Form 8933)",
+   "title": "Utilization Certification",
+   "revision": "Schedule F (Form 8933) (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+F\\s*\\(Form\\s+8933\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8933",
+   "source_file": "data/raw/kyotofin_blank/form-8933-schedule-f.pdf",
+   "boxes": [
+    "2 Date (MM/DD/YYYY) the LCA was submitted to the DOE",
+    "4 Supplier\u2019s name",
+    "5 Supplier\u2019s EIN"
+   ]
+  },
+  "form-8936": {
+   "id": "form-8936",
+   "label": "Form 8936",
+   "title": "Clean Vehicle Credits",
+   "revision": "2025 Form 8936",
+   "omb": [
+    "1545-2137"
+   ],
+   "aliases": [
+    "\\bForm\\s+8936(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8936.pdf",
+   "boxes": [
+    "8 Part III"
+   ]
+  },
+  "form-8936-schedule-a": {
+   "id": "form-8936-schedule-a",
+   "label": "Schedule A (Form 8936)",
+   "title": "Clean Vehicle Credit Amount",
+   "revision": "2025 Schedule A (Form 8936)",
+   "omb": [
+    "1545-2137"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8936\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8936",
+   "source_file": "data/raw/kyotofin_blank/form-8936-schedule-a.pdf",
+   "boxes": [
+    "4a Did you transfer the credit to the dealer at the time of sale?",
+    "11 Part III"
+   ]
+  },
+  "form-8938": {
+   "id": "form-8938",
+   "label": "Form 8938",
+   "title": "Statement Of Specified Foreign Financial Assets",
+   "revision": "Form 8938 (Rev. November 2021)",
+   "omb": [
+    "1545-2195"
+   ],
+   "aliases": [
+    "\\bForm\\s+8938(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8938.pdf",
+   "boxes": [
+    "1 Name(s) shown on return",
+    "3 Type of filer",
+    "5 Number of deposit accounts (reported in Part V)",
+    "6 Maximum value of all deposit accounts",
+    "7 Number of custodial accounts (reported in Part V)",
+    "8 Maximum value of all custodial accounts",
+    "10 Number of foreign assets (reported in Part Vl)",
+    "11 Maximum value of all assets (reported in Part Vl)"
+   ]
+  },
+  "form-8941": {
+   "id": "form-8941",
+   "label": "Form 8941",
+   "title": "Credit for Small Employer Health Insurance Premiums",
+   "revision": "2025 Form 8941",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8941(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8941.pdf",
+   "boxes": []
+  },
+  "form-8949": {
+   "id": "form-8949",
+   "label": "Form 8949",
+   "title": "Sales and Other Dispositions of Capital Assets",
+   "revision": "2025 Form 8949",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8949(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8949.pdf",
+   "boxes": []
+  },
+  "form-8958": {
+   "id": "form-8958",
+   "label": "Form 8958",
+   "title": "Allocation of Tax Amounts Between Certain Individuals in Community Property States",
+   "revision": "Form 8958 (Rev. November 2023)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8958(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8958.pdf",
+   "boxes": [
+    "1 Wages (each employer)",
+    "2 Interest income (each payer)",
+    "3 Dividends (each payer)",
+    "4 State income tax refund",
+    "5 Self-employment income (see instructions)",
+    "6 Capital gains and losses",
+    "7 Pension income",
+    "8 Rents, royalties, partnerships, estates, trusts"
+   ]
+  },
+  "form-8959": {
+   "id": "form-8959",
+   "label": "Form 8959",
+   "title": "Additional Medicare Tax",
+   "revision": "2025 Form 8959",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8959(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8959.pdf",
+   "boxes": [
+    "13 Part III"
+   ]
+  },
+  "form-8960": {
+   "id": "form-8960",
+   "label": "Form 8960",
+   "title": "Net Investment Income Tax\u2014Individuals, Estates, and Trusts",
+   "revision": "2025 Form 8960",
+   "omb": [
+    "1545-2227"
+   ],
+   "aliases": [
+    "\\bForm\\s+8960(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8960.pdf",
+   "boxes": [
+    "3 Annuities (see instructions)",
+    "9a Investment interest expenses (see instructions)",
+    "18a Net investment income (line 12 above)",
+    "19a Adjusted gross income (see instructions)",
+    "11 Part III"
+   ]
+  },
+  "form-8962": {
+   "id": "form-8962",
+   "label": "Form 8962",
+   "title": "Premium Tax Credit (PTC)",
+   "revision": "2025 Form 8962",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8962(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8962.pdf",
+   "boxes": [
+    "8b Monthly contribution amount. Divide line 8a",
+    "26 Part III"
+   ]
+  },
+  "form-8978": {
+   "id": "form-8978",
+   "label": "Form 8978",
+   "title": "Partner's Additional Reporting Year Tax",
+   "revision": "Form 8978 (Rev. January 2023)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8978(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8978.pdf",
+   "boxes": [
+    "5 Corrected taxable income. Subtract line 4 from",
+    "13 Increase/Decrease to tax. Subtract line 12 from",
+    "16 Part III"
+   ]
+  },
+  "form-8978-schedule-a": {
+   "id": "form-8978-schedule-a",
+   "label": "Schedule A (Form 8978)",
+   "title": "Partner's Additional Reporting Year Tax (Schedule of Adjustments)",
+   "revision": "Schedule A (Form 8978) (Rev. January 2023)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8978\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8978",
+   "source_file": "data/raw/kyotofin_blank/form-8978-schedule-a.pdf",
+   "boxes": []
+  },
+  "form-8990": {
+   "id": "form-8990",
+   "label": "Form 8990",
+   "title": "Limitation on Business Interest Expense Under Section 163(j)",
+   "revision": "Form 8990 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8990(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8990.pdf",
+   "boxes": [
+    "5 Section II\u2014Adjusted Taxable Income",
+    "25 Section IV\u2014163(j) Limitation Calculations",
+    "37 Part III"
+   ]
+  },
+  "form-8992": {
+   "id": "form-8992",
+   "label": "Form 8992",
+   "title": "U.S. Shareholder Calculation of Global Intangible Low-Taxed Income (GILTI)",
+   "revision": "Form 8992 (Rev. December 2022)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8992(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8992.pdf",
+   "boxes": [
+    "2 Deemed Tangible Income Return (DTIR)",
+    "3a Sum of Pro Rata Share of Tested Interest Expense"
+   ]
+  },
+  "form-8992-schedule-a": {
+   "id": "form-8992-schedule-a",
+   "label": "Schedule A (Form 8992)",
+   "title": "Schedule of Controlled Foreign Corporation (CFC) Information to Compute Global Intangible Low-Taxed Income (GILTI)",
+   "revision": "Schedule A (Form 8992) (Rev. December 2022)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8992\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8992",
+   "source_file": "data/raw/kyotofin_blank/form-8992-schedule-a.pdf",
+   "boxes": []
+  },
+  "form-8993": {
+   "id": "form-8993",
+   "label": "Form 8993",
+   "title": "Section 250 Deduction for Foreign-Derived Intangible Income (FDII) and Global Intangible Low-Taxed Income (GILTI)",
+   "revision": "Form 8993 (Rev. December 2025)",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8993(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8993.pdf",
+   "boxes": [
+    "7a Deemed tangible income return (DTIR) (10% of QBAI)",
+    "19 Part III"
+   ]
+  },
+  "form-8994": {
+   "id": "form-8994",
+   "label": "Form 8994",
+   "title": "Employer Credit for Paid Family and Medical Leave",
+   "revision": "Form 8994 (Rev. January 2021)",
+   "omb": [
+    "1545-2282"
+   ],
+   "aliases": [
+    "\\bForm\\s+8994(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8994.pdf",
+   "boxes": []
+  },
+  "form-8995": {
+   "id": "form-8995",
+   "label": "Form 8995",
+   "title": "Qualified Business Income Deduction Simplified Computation",
+   "revision": "2025 Form 8995",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8995(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8995.pdf",
+   "boxes": []
+  },
+  "form-8995-a": {
+   "id": "form-8995-a",
+   "label": "Form 8995-A",
+   "title": "Qualified Business Income Deduction",
+   "revision": "2025 Form 8995-A",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+8995-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8995-a.pdf",
+   "boxes": []
+  },
+  "form-8995-a-schedule-a": {
+   "id": "form-8995-a-schedule-a",
+   "label": "Schedule A (Form 8995-A)",
+   "title": "Specified Service Trades or Businesses",
+   "revision": "2025 Schedule A (Form 8995-A)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+A\\s*\\(Form\\s+8995-?A\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8995-a",
+   "source_file": "data/raw/kyotofin_blank/form-8995-a-schedule-a.pdf",
+   "boxes": [
+    "1a Trade or business name"
+   ]
+  },
+  "form-8995-a-schedule-b": {
+   "id": "form-8995-a-schedule-b",
+   "label": "Schedule B (Form 8995-A)",
+   "title": "Aggregation of Business Operations",
+   "revision": "Schedule B (Form 8995-A) (Rev. December 2022)",
+   "omb": [
+    "1545-2294"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+B\\s*\\(Form\\s+8995-?A\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8995-a",
+   "source_file": "data/raw/kyotofin_blank/form-8995-a-schedule-b.pdf",
+   "boxes": []
+  },
+  "form-8995-a-schedule-c": {
+   "id": "form-8995-a-schedule-c",
+   "label": "Schedule C (Form 8995-A)",
+   "title": "Loss Netting and Carryforward",
+   "revision": "Schedule C (Form 8995-A) (Rev. December 2022)",
+   "omb": [
+    "1545-2294"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+C\\s*\\(Form\\s+8995-?A\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8995-a",
+   "source_file": "data/raw/kyotofin_blank/form-8995-a-schedule-c.pdf",
+   "boxes": []
+  },
+  "form-8995-a-schedule-d": {
+   "id": "form-8995-a-schedule-d",
+   "label": "Schedule D (Form 8995-A)",
+   "title": "Special Rules for Patrons of Agricultural or Horticultural Cooperatives",
+   "revision": "Schedule D (Form 8995-A) (Rev. December 2022)",
+   "omb": [
+    "1545-2294"
+   ],
+   "aliases": [
+    "\\bSchedule\\s+D\\s*\\(Form\\s+8995-?A\\)"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "form-8995-a",
+   "source_file": "data/raw/kyotofin_blank/form-8995-a-schedule-d.pdf",
+   "boxes": [
+    "1a Trade, business, or aggregation name",
+    "2 Qualified business income allocable to qualified payments"
+   ]
+  },
+  "form-8997": {
+   "id": "form-8997",
+   "label": "Form 8997",
+   "title": "Initial and Annual Statement of Qualified Opportunity Fund (QOF) Investments",
+   "revision": "2025 Form 8997",
+   "omb": [
+    "1545-0123"
+   ],
+   "aliases": [
+    "\\bForm\\s+8997(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-8997.pdf",
+   "boxes": []
+  },
+  "form-9000": {
+   "id": "form-9000",
+   "label": "Form 9000",
+   "title": "Alternative Media Preference",
+   "revision": "Form 9000 (November 2021)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+9000(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-9000.pdf",
+   "boxes": [
+    "00 Standard Print (Cancels prior election)",
+    "01 Large Print",
+    "03 Audio (MP3)",
+    "04 Plain Text File (TXT)",
+    "05 Braille Ready File (BRF)"
+   ]
+  },
+  "form-926": {
+   "id": "form-926",
+   "label": "Form 926",
+   "title": "Return by a U.S. Transferor of Property to a Foreign Corporation",
+   "revision": "Form 926 (Rev. November 2018)",
+   "omb": [
+    "1545-0026"
+   ],
+   "aliases": [
+    "\\bForm\\s+926(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-926.pdf",
+   "boxes": [
+    "5a Identifying number, if any",
+    "5b Reference ID number",
+    "17 Type of nonrecognition transaction (see instructions) \u25b6"
+   ]
+  },
+  "form-9465": {
+   "id": "form-9465",
+   "label": "Form 9465",
+   "title": "Installment Agreement Request",
+   "revision": "Form 9465 (Rev. September 2020)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+9465(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-9465.pdf",
+   "boxes": [
+    "1a Your first name and initial",
+    "2 Name of your business (must no longer be operating)",
+    "9 Amount owed. Subtract line 8 from line 7 and enter the result"
+   ]
+  },
+  "form-965-a": {
+   "id": "form-965-a",
+   "label": "Form 965-A",
+   "title": "Individual Report of Net 965 Tax Liability",
+   "revision": "Form 965-A (Rev. January 2021)",
+   "omb": [
+    "1545-0074"
+   ],
+   "aliases": [
+    "\\bForm\\s+965-?A(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-965-a.pdf",
+   "boxes": []
+  },
+  "form-970": {
+   "id": "form-970",
+   "label": "Form 970",
+   "title": "Application To Use LIFO Inventory Method",
+   "revision": "Form 970 (Rev. November 2020)",
+   "omb": [
+    "1545-0042"
+   ],
+   "aliases": [
+    "\\bForm\\s+970(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-970.pdf",
+   "boxes": []
+  },
+  "form-982": {
+   "id": "form-982",
+   "label": "Form 982",
+   "title": "Reduction of Tax Attributes Due to Discharge of Indebtedness (and Section 1082 Basis Adjustment)",
+   "revision": "Form 982 (Rev. March 2018)",
+   "omb": [
+    "1545-0046"
+   ],
+   "aliases": [
+    "\\bForm\\s+982(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-982.pdf",
+   "boxes": [
+    "1 Amount excluded is due to (check applicable box(es)):",
+    "13 Part III"
+   ]
+  },
+  "form-t": {
+   "id": "form-t",
+   "label": "Form T",
+   "title": "Forest Activities Schedule",
+   "revision": "Form T (Timber) (Rev. December 2013)",
+   "omb": [
+    "1545-0007"
+   ],
+   "aliases": [
+    "\\bForm\\s+T(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-t.pdf",
+   "boxes": [
+    "3a Purchaser\u2019s name and address",
+    "4 Amount received: a In cash",
+    "4a Amount to be expensed under section 194(b)"
+   ]
+  },
+  "form-w-2": {
+   "id": "form-w-2",
+   "label": "Form W-2",
+   "title": "Wage and Tax Statement",
+   "revision": "2025 Form W-2",
+   "omb": [
+    "1545-0029"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2(?![\\w-])",
+    "(?<![\\w-])W-?2(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-prior_fw2--2025.pdf",
+   "boxes": [
+    "16 State wages, tips, etc. 17 State income tax",
+    "18 Local wages, tips, etc. 19 Local income tax",
+    "8 Allocated tips",
+    "10 Dependent care benefits",
+    "20 Locality name",
+    "1 Wages, tips, other compensation",
+    "3 Social security wages",
+    "4 Social security tax withheld"
+   ]
+  },
+  "form-w-2as": {
+   "id": "form-w-2as",
+   "label": "Form W-2AS",
+   "title": "American Samoa Wage and Tax Statement",
+   "revision": "2026 Form W-2AS",
+   "omb": [
+    "1545-0029"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2AS(?![\\w-])",
+    "(?<![\\w-])W-?2AS(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-w-2as.pdf",
+   "boxes": [
+    "2 Samoa income tax withheld",
+    "14b Treasury Tipped Occupation Code(s) 12d",
+    "1 Wages, tips, other compensation",
+    "3 Social security wages",
+    "4 Social security tax withheld",
+    "5 Medicare wages and tips",
+    "6 Medicare tax withheld",
+    "7 Social security tips"
+   ]
+  },
+  "form-w-2c": {
+   "id": "form-w-2c",
+   "label": "Form W-2C",
+   "title": "Corrected Wage and Tax Statement",
+   "revision": "Form W-2c (Rev. January 2026)",
+   "omb": [
+    "1545-0029"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2C(?![\\w-])",
+    "(?<![\\w-])W-?2C(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-w-2c.pdf",
+   "boxes": [
+    "14a Other (see instructions)",
+    "14b Treasury Tipped Occupation Code(s)",
+    "16 State wages, tips, etc",
+    "18 Local wages, tips, etc",
+    "8 Allocated tips",
+    "10 Dependent care benefits",
+    "17 State income tax",
+    "19 Local income tax"
+   ]
+  },
+  "form-w-2g": {
+   "id": "form-w-2g",
+   "label": "Form W-2G",
+   "title": "Certain Gambling Winnings",
+   "revision": "Form W-2G (Rev. January 2026)",
+   "omb": [
+    "1545-0238"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2G(?![\\w-])",
+    "(?<![\\w-])W-?2G(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/irs_revisions/irs-pdf_fw2g.pdf",
+   "boxes": [
+    "1 Reportable winnings",
+    "2 Date won",
+    "3 Type of wager",
+    "5 Transaction",
+    "7 Winnings from identical wagers",
+    "9 WINNER\u2019S TIN",
+    "11 First identification no",
+    "12 Second identification no"
+   ]
+  },
+  "form-w-2gu": {
+   "id": "form-w-2gu",
+   "label": "Form W-2GU",
+   "title": "Guam Wage and Tax Statement",
+   "revision": "2026 Form W-2GU",
+   "omb": [
+    "1545-0029"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2GU(?![\\w-])",
+    "(?<![\\w-])W-?2GU(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-w-2gu.pdf",
+   "boxes": [
+    "2 Guam income tax withheld",
+    "14b Treasury Tipped Occupation Code(s) 12d",
+    "1 Wages, tips, other compensation",
+    "3 Social security wages",
+    "4 Social security tax withheld",
+    "5 Medicare wages and tips",
+    "6 Medicare tax withheld",
+    "7 Social security tips"
+   ]
+  },
+  "form-w-2vi": {
+   "id": "form-w-2vi",
+   "label": "Form W-2VI",
+   "title": "U.S. Virgin Islands Wage and Tax Statement",
+   "revision": "2026 Form W-2 VI",
+   "omb": [
+    "1545-0029"
+   ],
+   "aliases": [
+    "\\bForm\\s+W-?2VI(?![\\w-])",
+    "(?<![\\w-])W-?2VI(?![\\w-])"
+   ],
+   "jurisdiction": "US-federal",
+   "parent": "",
+   "source_file": "data/raw/kyotofin_blank/form-w-2vi.pdf",
+   "boxes": [
+    "2 VI income tax withheld",
+    "14b Treasury Tipped Occupation Code(s) 12d",
+    "1 Wages, tips, other compensation",
+    "3 Social security wages",
+    "4 Social security tax withheld",
+    "5 Medicare wages and tips",
+    "6 Medicare tax withheld",
+    "7 Social security tips"
+   ]
+  },
+  "in-form-16": {
+   "id": "in-form-16",
+   "label": "Form No. 16",
+   "title": "Certificate under section 203 for tax deducted at source on salary (India)",
+   "aliases": [
+    "FORM\\s+NO\\.?\\s*16\\b",
+    "\\bForm[\\s-]*16\\b(?!\\s*A)"
+   ],
+   "omb": [],
+   "boxes": [
+    "Certificate under Section 203",
+    "TAN of the Deductor",
+    "Gross Salary",
+    "Deductions under section 16",
+    "Income chargeable under the head Salaries",
+    "Deductions under Chapter VI-A",
+    "Health and education cess",
+    "Relief under section 89"
+   ],
+   "jurisdiction": "IN",
+   "revision": "",
+   "parent": "",
+   "source_file": "data/raw/in_formats (structure)"
+  },
+  "in-form-26as": {
+   "id": "in-form-26as",
+   "label": "Form 26AS",
+   "title": "Annual Tax Statement (India, TRACES)",
+   "aliases": [
+    "\\bForm\\s*26\\s*AS\\b",
+    "\\b26AS\\b"
+   ],
+   "omb": [],
+   "boxes": [
+    "Annual Tax Statement",
+    "Details of Tax Deducted at Source",
+    "Name of Deductor",
+    "TAN of Deductor",
+    "Status of Booking",
+    "Details of Tax Deducted at Source for 15G / 15H",
+    "Details of Tax Collected at Source",
+    "Details of Paid Refund"
+   ],
+   "jurisdiction": "IN",
+   "revision": "",
+   "parent": "",
+   "source_file": "data/raw/in_formats (structure)"
+  },
+  "in-ais": {
+   "id": "in-ais",
+   "label": "AIS",
+   "title": "Annual Information Statement (India, income-tax e-filing portal)",
+   "aliases": [
+    "\\bAnnual Information Statement\\b",
+    "\\(AIS\\)"
+   ],
+   "omb": [],
+   "boxes": [
+    "Information relating to tax deducted or collected at source",
+    "Specified financial transaction (SFT)",
+    "Information Code",
+    "Information Source",
+    "Payment of taxes",
+    "Demand and refund",
+    "TDS-192",
+    "SFT-016"
+   ],
+   "jurisdiction": "IN",
+   "revision": "",
+   "parent": "",
+   "source_file": "data/raw/in_formats (structure)"
+  }
+ },
+ "omb_index": {
+  "1545-0074": [
+   "form-1040",
+   "form-1040-nr",
+   "form-1040-nr-schedule-a",
+   "form-1040-nr-schedule-nec",
+   "form-1040-nr-schedule-oi",
+   "form-1040-nr-schedule-p",
+   "form-1040-schedule-1",
+   "form-1040-schedule-1-a",
+   "form-1040-schedule-2",
+   "form-1040-schedule-3",
+   "form-1040-schedule-8812",
+   "form-1040-schedule-a",
+   "form-1040-schedule-b",
+   "form-1040-schedule-c",
+   "form-1040-schedule-d",
+   "form-1040-schedule-e",
+   "form-1040-schedule-eic",
+   "form-1040-schedule-f",
+   "form-1040-schedule-h",
+   "form-1040-schedule-j",
+   "form-1040-schedule-r",
+   "form-1040-schedule-se",
+   "form-1040-ss",
+   "form-1040-x",
+   "form-1116",
+   "form-1116-schedule-c",
+   "form-1310",
+   "form-172",
+   "form-2106",
+   "form-2120",
+   "form-2210",
+   "form-2210-f",
+   "form-2350",
+   "form-2441",
+   "form-2555",
+   "form-3800",
+   "form-3903",
+   "form-4136",
+   "form-4137",
+   "form-4563",
+   "form-461",
+   "form-4835",
+   "form-4868",
+   "form-4970",
+   "form-5074",
+   "form-5329",
+   "form-5695",
+   "form-6198",
+   "form-6251",
+   "form-6781",
+   "form-7206",
+   "form-8082",
+   "form-8283",
+   "form-8332",
+   "form-8379",
+   "form-8396",
+   "form-8594",
+   "form-8606",
+   "form-8615",
+   "form-8689",
+   "form-8697",
+   "form-8801",
+   "form-8814",
+   "form-8815",
+   "form-8824",
+   "form-8828",
+   "form-8829",
+   "form-8839",
+   "form-8840",
+   "form-8843",
+   "form-8853",
+   "form-8854",
+   "form-8859",
+   "form-8862",
+   "form-8863",
+   "form-8866",
+   "form-8867",
+   "form-8880",
+   "form-8888",
+   "form-8889",
+   "form-8908",
+   "form-8915-f",
+   "form-8917",
+   "form-8919",
+   "form-8949",
+   "form-8958",
+   "form-8959",
+   "form-8962",
+   "form-8995",
+   "form-8995-a",
+   "form-8995-a-schedule-a",
+   "form-9000",
+   "form-9465",
+   "form-965-a"
+  ],
+  "1545-0092": [
+   "form-1041-schedule-k-1"
+  ],
+  "1545-0096": [
+   "form-1042-s"
+  ],
+  "1545-0123": [
+   "form-1065-schedule-d",
+   "form-1065-schedule-k-1",
+   "form-1118",
+   "form-1118-schedule-i",
+   "form-1118-schedule-j",
+   "form-1118-schedule-k",
+   "form-1118-schedule-l",
+   "form-1120-s-schedule-k-1",
+   "form-2439",
+   "form-4255",
+   "form-5471",
+   "form-5471-schedule-e",
+   "form-5471-schedule-g-1",
+   "form-5471-schedule-h",
+   "form-5471-schedule-i-1",
+   "form-5471-schedule-j",
+   "form-5471-schedule-m",
+   "form-5471-schedule-p",
+   "form-5471-schedule-q",
+   "form-5471-schedule-r",
+   "form-7207",
+   "form-7210",
+   "form-7211",
+   "form-7213",
+   "form-7217",
+   "form-7218",
+   "form-8805",
+   "form-8825",
+   "form-8835",
+   "form-8845",
+   "form-8846",
+   "form-8864",
+   "form-8865",
+   "form-8865-schedule-k-1",
+   "form-8865-schedule-k-2",
+   "form-8865-schedule-k-3",
+   "form-8883",
+   "form-8911",
+   "form-8911-schedule-a",
+   "form-8933",
+   "form-8933-schedule-a",
+   "form-8933-schedule-b",
+   "form-8933-schedule-c",
+   "form-8933-schedule-d",
+   "form-8933-schedule-e",
+   "form-8933-schedule-f",
+   "form-8941",
+   "form-8978",
+   "form-8978-schedule-a",
+   "form-8990",
+   "form-8992",
+   "form-8992-schedule-a",
+   "form-8993",
+   "form-8997"
+  ],
+  "1545-2232": [
+   "form-1095-a"
+  ],
+  "1545-2252": [
+   "form-1095-b"
+  ],
+  "1545-2251": [
+   "form-1095-c"
+  ],
+  "1545-2197": [
+   "form-1097-btc"
+  ],
+  "1545-1380": [
+   "form-1098"
+  ],
+  "1545-1959": [
+   "form-1098-c"
+  ],
+  "1545-1576": [
+   "form-1098-e"
+  ],
+  "1545-2284": [
+   "form-1098-f"
+  ],
+  "1545-2234": [
+   "form-1098-q"
+  ],
+  "1545-1574": [
+   "form-1098-t"
+  ],
+  "1545-0877": [
+   "form-1099-a"
+  ],
+  "1545-0715": [
+   "form-1099-b"
+  ],
+  "1545-1424": [
+   "form-1099-c"
+  ],
+  "1545-1814": [
+   "form-1099-cap"
+  ],
+  "1545-2330": [
+   "form-1099-da"
+  ],
+  "1545-0110": [
+   "form-1099-div"
+  ],
+  "1545-0120": [
+   "form-1099-g"
+  ],
+  "1545-1813": [
+   "form-1099-h"
+  ],
+  "1545-0112": [
+   "form-1099-int"
+  ],
+  "1545-2205": [
+   "form-1099-k"
+  ],
+  "1545-2281": [
+   "form-1099-ls",
+   "form-1099-sb"
+  ],
+  "1545-1519": [
+   "form-1099-ltc"
+  ],
+  "1545-0115": [
+   "form-1099-misc"
+  ],
+  "1545-0116": [
+   "form-1099-nec"
+  ],
+  "1545-0117": [
+   "form-1099-oid"
+  ],
+  "1545-0118": [
+   "form-1099-patr"
+  ],
+  "1545-1760": [
+   "form-1099-q"
+  ],
+  "1545-0119": [
+   "form-1099-r"
+  ],
+  "1545-0997": [
+   "form-1099-s"
+  ],
+  "1545-1517": [
+   "form-1099-sa"
+  ],
+  "1545-0121": [
+   "form-1116-schedule-b"
+  ],
+  "1545-2070": [
+   "form-3115"
+  ],
+  "1545-0155": [
+   "form-3468"
+  ],
+  "1545-2129": [
+   "form-3921",
+   "form-3922"
+  ],
+  "1545-2336": [
+   "form-4547"
+  ],
+  "1545-0172": [
+   "form-4562"
+  ],
+  "1545-0177": [
+   "form-4684"
+  ],
+  "1545-0184": [
+   "form-4797"
+  ],
+  "1545-0191": [
+   "form-4952"
+  ],
+  "1545-0193": [
+   "form-4972"
+  ],
+  "1545-0704": [
+   "form-5471-schedule-o"
+  ],
+  "1545-0747": [
+   "form-5498"
+  ],
+  "1545-1815": [
+   "form-5498-esa"
+  ],
+  "1545-2262": [
+   "form-5498-qa"
+  ],
+  "1545-1518": [
+   "form-5498-sa"
+  ],
+  "1545-0013": [
+   "form-56"
+  ],
+  "1545-0216": [
+   "form-5713",
+   "form-5713-schedule-a",
+   "form-5713-schedule-b",
+   "form-5713-schedule-c"
+  ],
+  "1545-0219": [
+   "form-5884"
+  ],
+  "1545-0228": [
+   "form-6252"
+  ],
+  "1545-0231": [
+   "form-6478"
+  ],
+  "1545-0619": [
+   "form-6765"
+  ],
+  "1545-2302": [
+   "form-7203"
+  ],
+  "1545-2296": [
+   "form-7204"
+  ],
+  "1545-2004": [
+   "form-7205"
+  ],
+  "1545-0889": [
+   "form-8275",
+   "form-8275-r"
+  ],
+  "1545-0902": [
+   "form-8288-a"
+  ],
+  "1545-1008": [
+   "form-8582"
+  ],
+  "1545-1034": [
+   "form-8582-cr"
+  ],
+  "1545-0984": [
+   "form-8586"
+  ],
+  "1545-0988": [
+   "form-8609-a"
+  ],
+  "1545-1035": [
+   "form-8611"
+  ],
+  "1545-1002": [
+   "form-8621"
+  ],
+  "1545-1505": [
+   "form-8820"
+  ],
+  "1545-1205": [
+   "form-8826"
+  ],
+  "1545-1354": [
+   "form-8833"
+  ],
+  "1545-1374": [
+   "form-8834"
+  ],
+  "1545-1395": [
+   "form-8838"
+  ],
+  "1545-1668": [
+   "form-8838-p",
+   "form-8865-schedule-g",
+   "form-8865-schedule-h",
+   "form-8865-schedule-o",
+   "form-8865-schedule-p"
+  ],
+  "1545-1444": [
+   "form-8844"
+  ],
+  "1545-1910": [
+   "form-8858",
+   "form-8858-schedule-m"
+  ],
+  "1545-1722": [
+   "form-8873"
+  ],
+  "1545-1804": [
+   "form-8874"
+  ],
+  "1545-1810": [
+   "form-8881"
+  ],
+  "1545-1809": [
+   "form-8882"
+  ],
+  "1545-1800": [
+   "form-8886"
+  ],
+  "1545-1914": [
+   "form-8896"
+  ],
+  "1545-1983": [
+   "form-8900"
+  ],
+  "1545-1982": [
+   "form-8906"
+  ],
+  "1545-2025": [
+   "form-8912"
+  ],
+  "1545-2089": [
+   "form-8925"
+  ],
+  "1545-2126": [
+   "form-8932"
+  ],
+  "1545-2137": [
+   "form-8936",
+   "form-8936-schedule-a"
+  ],
+  "1545-2195": [
+   "form-8938"
+  ],
+  "1545-2227": [
+   "form-8960"
+  ],
+  "1545-2282": [
+   "form-8994"
+  ],
+  "1545-2294": [
+   "form-8995-a-schedule-b",
+   "form-8995-a-schedule-c",
+   "form-8995-a-schedule-d"
+  ],
+  "1545-0026": [
+   "form-926"
+  ],
+  "1545-0042": [
+   "form-970"
+  ],
+  "1545-0046": [
+   "form-982"
+  ],
+  "1545-0007": [
+   "form-t"
+  ],
+  "1545-0029": [
+   "form-w-2",
+   "form-w-2as",
+   "form-w-2c",
+   "form-w-2gu",
+   "form-w-2vi"
+  ],
+  "1545-0238": [
+   "form-w-2g"
+  ]
+ },
+ "not_in_list": "not_in_this_list"
+}
