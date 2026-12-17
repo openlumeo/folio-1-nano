@@ -138,7 +138,7 @@ intervals (2,000 resamples).
 By tier: clean 100%, identifiers masked 100%, Indian cross-border 100%, open set 98.4%, substitute layouts 95.3%,
 degraded scans 88.8%, form-revision split 88.8%. The identifier rules settled 34% of pages, all correctly (209 of 209).
 
-Confidence ranks errors well: keeping the 95% of pages with the highest confidence gives 99.2% accuracy, and the top
+Confidence ranks errors well: keeping the 95% of pages with the highest confidence gives 99.1% accuracy (580 of 585), and the top
 90% gives 99.5% (AURC 0.0022, expected calibration error 0.016).
 
 **Frozen confirmation set of unseen material, 308 labelled pages**
