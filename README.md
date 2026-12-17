@@ -28,7 +28,7 @@ extra_gated_fields:
   Affiliation: text
   Country: country
   Intended use: text
-  I will use Folio 1 Nano only for non-commercial purposes under the PolyForm Noncommercial License 1.0.0: checkbox
+  I will use Folio 1 Nano only for non-commercial purposes under the PolyForm Noncommercial License: checkbox
 extra_gated_button_content: Submit request
 model-index:
 - name: Folio 1 Nano
